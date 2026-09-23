@@ -36,7 +36,9 @@ export function getI18n(url: URL) {
 export function buildAlternates(path = ''): Record<string, string> {
   const base = 'https://marronnierparkkorea.com';
   const clean = path.replace(/^\/+/, '').replace(/\/+$/, '');
-  const mk = (l: string) => `${base}/${l}${clean ? '/' + clean : ''}`;
+  // Always end with a trailing slash so canonical/hreflang match the
+  // `trailingSlash: 'always'` build output (e.g. `/ko/`, `/ko/privacy-policy/`).
+  const mk = (l: string) => `${base}/${l}/${clean ? clean + '/' : ''}`;
   return {
     zh: mk('zh'),
     en: mk('en'),

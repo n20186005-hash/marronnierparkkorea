@@ -1,1 +1,6 @@
-/ /ko/ 302
+# Canonicalize language URLs: 301 the no-trailing-slash form to the slash form
+# so Google does not index both `/ko` and `/ko/` as separate pages.
+/ko /ko/ 301
+/en /en/ 301
+/ja /ja/ 301
+/zh /zh/ 301
