@@ -1,0 +1,32 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { languagesList } from '../../../i18n/ui';
+import { labels, nearby, type NearbyLanguage } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languagesList.map((lang) => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as NearbyLanguage;
+const copy = labels[lang];
+const title = `${copy.home} · ${copy.nearby}`;
+---
+<BaseLayout title={title} description={title} path="nearby" parkMetadata={false}>
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <a class="underline" href={`/${lang}/`}>{copy.home}</a>
+    <h1 class="text-4xl font-semibold mt-4 mb-8">{copy.nearby}</h1>
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {nearby.map((place) => (
+        <li class="rounded-xl overflow-hidden border border-[var(--border-color)] bg-[var(--card-bg)]">
+          <a class="block h-full hover:underline" href={`/${lang}/nearby/${place.slug}/`}>
+            <img src={place.image} alt={place.name[lang]} width="480" height="270" loading="lazy" class="w-full aspect-video object-cover" />
+            <div class="p-4">
+              <h2 class="text-xl font-semibold">{place.name[lang]}</h2>
+              <p class="mt-2 text-sm">{place.tip[lang]}</p>
+            </div>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+</BaseLayout>

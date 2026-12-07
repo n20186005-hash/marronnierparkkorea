@@ -1,0 +1,1230 @@
+[
+  {
+    "slug": "naksan-park",
+    "name": {
+      "en": "Naksan Park",
+      "zh": "骆山公园",
+      "ja": "駱山公園",
+      "ko": "낙산공원"
+    },
+    "tip": {
+      "en": "Follow the ridge beside the fortress wall for open views over the rooftops of Jongno.",
+      "zh": "沿城墙登上山脊，从高处看钟路层层铺开的屋顶。",
+      "ja": "城壁沿いの尾根を登ると、鍾路の屋根が眼下に広がります。",
+      "ko": "성곽을 따라 능선에 오르면 종로의 지붕들이 한눈에 펼쳐집니다."
+    },
+    "station": "혜화역",
+    "address": "종로구 낙산길 41",
+    "manager": {
+      "en": "Seoul Metropolitan Government",
+      "zh": "首尔特别市",
+      "ja": "ソウル特別市",
+      "ko": "서울특별시"
+    },
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=106941",
+    "photo": "https://commons.wikimedia.org/wiki/File:Naksan_Park_2.jpg",
+    "image": "/nearby/naksan-park.jpg",
+    "background": {
+      "en": "Naksan is the eastern hill of the old walled capital. The park’s upper path meets the Seoul City Wall trail.",
+      "zh": "骆山是旧都城东侧的山丘，公园上层步道接入汉阳都城城墙步道。",
+      "ja": "駱山は旧都城の東の丘で、公園上部の道は漢陽都城の城壁ルートにつながります。",
+      "ko": "낙산은 옛 도성의 동쪽 언덕입니다. 공원 위쪽 길은 한양도성 성곽길과 이어집니다."
+    },
+    "free": true,
+    "hours": {
+      "en": "Open 24 hours",
+      "zh": "全天开放",
+      "ja": "24時間開放",
+      "ko": "24시간 개방"
+    }
+  },
+  {
+    "slug": "ihwa-mural-village",
+    "name": {
+      "en": "Ihwa Mural Village",
+      "zh": "梨花壁画村",
+      "ja": "梨花壁画村",
+      "ko": "이화벽화마을"
+    },
+    "tip": {
+      "en": "Look for murals on the uphill lanes below Naksan and leave residential doorways clear.",
+      "zh": "在骆山下的坡道找壁画，经过民居时给住户留出门口通道。",
+      "ja": "駱山のふもとの坂道で壁画を探し、民家の出入口は空けておきましょう。",
+      "ko": "낙산 아래 오르막 골목에서 벽화를 찾아보고 주택 출입구는 비워 주세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 이화장길 70-11",
+    "manager": null,
+    "source": "https://english.visitseoul.net/nature/IhwaMuralVillage/ENPz90c1l",
+    "photo": "https://commons.wikimedia.org/wiki/File:Ihwa_Mural_Village%2C_Ihwa-dong.jpg",
+    "image": "/nearby/ihwa-mural-village.jpg",
+    "background": {
+      "en": "The artwork is spread through a lived-in neighborhood beneath the fortress wall. Work your way uphill in daylight to make the most of the painted details and open views.",
+      "zh": "作品分布在城墙下仍有人居住的街巷里。白天慢慢向上走，壁画细节和开阔的街景都看得更清楚。",
+      "ja": "作品は城壁下の住宅街に点在します。明るいうちに坂を上ると、壁画の細部や開けた景色を楽しめます。",
+      "ko": "작품은 성곽 아래 주민이 사는 골목에 흩어져 있습니다. 낮에 오르면 벽화의 세부와 탁 트인 풍경을 볼 수 있습니다."
+    },
+    "free": true,
+    "hours": null
+  },
+  {
+    "slug": "daehangno",
+    "name": {
+      "en": "Daehangno",
+      "zh": "大学路",
+      "ja": "大学路",
+      "ko": "대학로"
+    },
+    "tip": {
+      "en": "Read the playbills around Hyehwa before choosing a small-theater performance for the evening.",
+      "zh": "先看惠化站周边的演出海报，再选一场晚上想看的小剧场演出。",
+      "ja": "恵化駅周辺のポスターを見て、夜に観たい小劇場公演を選びましょう。",
+      "ko": "혜화역 주변 공연 포스터를 살펴보고 저녁에 볼 소극장 공연을 골라 보세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 대학로",
+    "manager": null,
+    "source": "https://english.visitseoul.net/area/Daehak-ro/ENP002107",
+    "photo": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=138010",
+    "image": "/nearby/daehangno.jpg",
+    "background": {
+      "en": "The district’s stages range from small rooms tucked into side streets to major performing arts venues. The blocks around Marronnier Park are the best place to start browsing listings.",
+      "zh": "这里既有藏在支巷里的小剧场，也有大型演出场馆。想找当天节目，可以先看马罗尼埃公园周边的海报和售票处。",
+      "ja": "路地の小劇場から大きな公演会場までそろいます。公演を探すならマロニエ公園周辺の掲示や窓口から回ってみましょう。",
+      "ko": "골목의 소극장부터 큰 공연장까지 모여 있습니다. 공연을 고르려면 마로니에공원 주변의 안내판과 매표소부터 둘러보세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "changgyeonggung",
+    "name": {
+      "en": "Changgyeonggung",
+      "zh": "昌庆宫",
+      "ja": "昌慶宮",
+      "ko": "창경궁"
+    },
+    "tip": {
+      "en": "Enter through Honghwamun, see the royal hall, then follow the garden paths toward the pond.",
+      "zh": "从弘化门入宫，先看正殿，再沿园路走到池塘。",
+      "ja": "弘化門から入り、正殿を見てから庭園の小道を池へ進みます。",
+      "ko": "홍화문으로 들어가 정전을 보고 정원길을 따라 연못으로 향해 보세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 창경궁로 185",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EA%B2%BD%EA%B6%81_%EC%A0%95%EB%A9%B4_%EC%A0%84%EA%B2%BD1_%282014%29.jpg",
+    "image": "/nearby/changgyeonggung.jpg",
+    "background": {
+      "en": "The palace grounds combine formal courts with an open garden around Chundangji. The contrast is most apparent when you walk from the paved court toward the trees.",
+      "zh": "昌庆宫既有规整的殿前庭院，也有春塘池周边开阔的园林。从石铺庭院走向林地，能明显感受到空间变化。",
+      "ja": "整然とした宮殿の中庭と春塘池を囲む庭園があります。石畳の広場から木立へ進むと、空間の変化がよくわかります。",
+      "ko": "정형적인 궁궐 마당과 춘당지 주변의 열린 정원이 어우러집니다. 돌이 깔린 마당에서 나무가 있는 길로 옮겨 가면 차이가 뚜렷합니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "changdeokgung",
+    "name": {
+      "en": "Changdeokgung",
+      "zh": "昌德宫",
+      "ja": "昌徳宮",
+      "ko": "창덕궁"
+    },
+    "tip": {
+      "en": "Start at Donhwamun and set aside a separate time slot if you plan to visit the Secret Garden.",
+      "zh": "从敦化门开始参观，想进后苑的话，提前留出单独的场次。",
+      "ja": "敦化門から見学を始め、後苑へ行く場合は別に入場時間を確保しましょう。",
+      "ko": "돈화문에서 관람을 시작하고 후원에 갈 계획이면 별도 관람 시간을 마련하세요."
+    },
+    "station": "안국역",
+    "address": "종로구 율곡로 99",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71139",
+    "image": "/nearby/changdeokgung.jpg",
+    "background": {
+      "en": "The UNESCO-listed palace follows the terrain, with gates and courts unfolding around the hillside. Its garden is a separate part of the visit.",
+      "zh": "这座世界遗产宫殿顺着地势布局，门楼与庭院沿山坡次第展开。后苑是独立的参观部分。",
+      "ja": "世界遺産の宮殿は地形に沿って造られ、門と中庭が斜面に沿って続きます。後苑は別枠で見学します。",
+      "ko": "세계유산인 궁궐은 지형을 따라 배치되어 문과 마당이 언덕을 따라 이어집니다. 후원은 별도로 관람합니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "jongmyo",
+    "name": {
+      "en": "Jongmyo",
+      "zh": "宗庙",
+      "ja": "宗廟",
+      "ko": "종묘"
+    },
+    "tip": {
+      "en": "View the long ancestral shrine from the courtyard and check which admission format applies that day.",
+      "zh": "从庭院看绵长的祭殿，出发前查当天采用哪种入场方式。",
+      "ja": "中庭から長い祭殿を眺め、当日の入場方式を確認しましょう。",
+      "ko": "마당에서 길게 이어지는 제향 건물을 보고 당일 입장 방식을 확인하세요."
+    },
+    "station": "종로3가역",
+    "address": "종로구 종로 157",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://www.heritage.go.kr/heri/gungDetail/gogungDetail.do?detail_code=19&gung_number=5&language=eng&serial_number=62",
+    "image": "/nearby/jongmyo.jpg",
+    "background": {
+      "en": "The shrine enshrines royal ancestral tablets of the Joseon dynasty. The long horizontal roofline and repeated bays give the main hall its distinctive appearance.",
+      "zh": "宗庙供奉朝鲜王朝王室祖先的神位。正殿屋脊很长，重复排列的开间使立面显得格外整齐。",
+      "ja": "朝鮮王朝の王室の位牌をまつる廟です。長い屋根と規則正しく連なる柱間が正殿の特徴です。",
+      "ko": "조선 왕실의 신주를 모시는 사당입니다. 길게 뻗은 지붕과 반복되는 칸이 정전의 특징입니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "heunginjimun",
+    "name": {
+      "en": "Heunginjimun",
+      "zh": "兴仁之门",
+      "ja": "興仁之門",
+      "ko": "흥인지문"
+    },
+    "tip": {
+      "en": "Use the public pavement to look back at the gate and its curved defensive enclosure.",
+      "zh": "站在人行道上回望城门和外侧弧形瓮城。",
+      "ja": "歩道から城門を振り返ると、弧を描く外壁も見渡せます。",
+      "ko": "인도에서 성문과 바깥을 둘러싼 둥근 옹성을 함께 바라보세요."
+    },
+    "station": "동대문역",
+    "address": "종로구 종로 288",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://seoulcitywall.seoul.go.kr/",
+    "photo": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%ED%9D%A5%EC%9D%B8%EC%A7%80%EB%AC%B8_%EC%95%BC%EA%B2%BD.jpg",
+    "image": "/nearby/heunginjimun.jpg",
+    "background": {
+      "en": "This was the eastern gate of the old capital. The semicircular outer wall is especially easy to read from the open ground toward the city wall museum.",
+      "zh": "这里是旧都城的东门。朝城墙博物馆一侧的开阔地望过去，半圆形瓮城的轮廓尤其清楚。",
+      "ja": "旧都城の東門です。漢陽都城博物館側の開けた場所から、半円形の外壁の輪郭がよく見えます。",
+      "ko": "옛 도성의 동쪽 문입니다. 한양도성박물관 쪽 열린 공간에서 반원형 옹성의 윤곽을 보기 좋습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "dongdaemun-design-plaza",
+    "name": {
+      "en": "Dongdaemun Design Plaza",
+      "zh": "东大门设计广场",
+      "ja": "東大門デザインプラザ",
+      "ko": "동대문디자인플라자"
+    },
+    "tip": {
+      "en": "Walk around the curved metal exterior before looking up the exhibition you want to see.",
+      "zh": "先绕着弧形金属外墙走一圈，再查想看的展览入口。",
+      "ja": "曲線を描く金属の外壁を一周してから、目当ての展示を探しましょう。",
+      "ko": "곡선형 금속 외벽을 한 바퀴 둘러보고 보고 싶은 전시를 찾아보세요."
+    },
+    "station": "동대문역사문화공원역",
+    "address": "중구 을지로 281",
+    "manager": {
+      "en": "Seoul Design Foundation",
+      "zh": "首尔设计财团",
+      "ja": "ソウルデザイン財団",
+      "ko": "서울디자인재단"
+    },
+    "source": "https://ddp.or.kr/",
+    "photo": "https://www.plusplanner.kr/shop_view/?idx=247",
+    "image": "/nearby/dongdaemun-design-plaza.jpg",
+    "background": {
+      "en": "The complex includes indoor galleries and outdoor public space on several levels. Check the building or hall on your event ticket before choosing an entrance.",
+      "zh": "园区有室内展厅，也有多层户外公共空间。先看活动票上的楼栋或展厅名称，再选入口。",
+      "ja": "屋内展示室と段差のある屋外広場で構成されています。チケットに記載された棟や会場を確認して入口を選びましょう。",
+      "ko": "실내 전시실과 여러 층위의 야외 공간으로 구성됩니다. 행사 티켓에 표시된 건물이나 전시장을 확인한 뒤 입구를 찾으세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "gwangjang-market",
+    "name": {
+      "en": "Gwangjang Market",
+      "zh": "广藏市场",
+      "ja": "広蔵市場",
+      "ko": "광장시장"
+    },
+    "tip": {
+      "en": "Look for mung bean pancakes at the food stalls and keep the narrow aisles clear when stopping.",
+      "zh": "到熟食摊找绿豆煎饼，在窄过道停留时给其他人留出通路。",
+      "ja": "屋台で緑豆のチヂミを探し、狭い通路では人が通れるように立ち止まりましょう。",
+      "ko": "먹거리 골목에서 빈대떡을 찾아보고 좁은 통로에 멈출 때는 길을 비워 주세요."
+    },
+    "station": "종로5가역",
+    "address": "종로구 창경궁로 88",
+    "manager": null,
+    "source": "https://www.kwangjangmarket.co.kr/",
+    "photo": "https://ai.gloshell.com/blog/zh/gwangjang-market-food-fabric-guide",
+    "image": "/nearby/gwangjang-market.jpg",
+    "background": {
+      "en": "The market has fabric and clothing areas as well as food lanes. Choose the food entrance for a quick tasting stop and leave more time if you plan to shop for textiles.",
+      "zh": "这里有布料、服装和熟食区。只想尝小吃可从食摊密集的一侧进入，想买布料则多留一点时间。",
+      "ja": "食堂街のほかに生地や衣料品の売り場もあります。食べ歩きなら屋台の多い入口を選び、生地を見るなら時間を長めに取りましょう。",
+      "ko": "먹거리 골목 외에 원단과 의류 구역도 있습니다. 간단히 맛보려면 먹거리 쪽 입구를 이용하고 원단도 볼 예정이면 시간을 넉넉히 잡으세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "cheonggyecheon",
+    "name": {
+      "en": "Cheonggyecheon",
+      "zh": "清溪川",
+      "ja": "清渓川",
+      "ko": "청계천"
+    },
+    "tip": {
+      "en": "Enter the stream walk near Baeogae Bridge and use the bridge names to track your progress.",
+      "zh": "从排伍盖桥附近下到水边，沿途看桥名就能判断走到哪一段。",
+      "ja": "ペオゲ橋付近から川沿いに下り、橋の名前を目印に歩きましょう。",
+      "ko": "배오개다리 부근에서 하천 산책로로 내려가 다리 이름을 이정표로 삼아 걸어 보세요."
+    },
+    "station": "종로5가역",
+    "address": "종로구 배오개다리",
+    "manager": {
+      "en": "Seoul Facilities Corporation",
+      "zh": "首尔设施公团",
+      "ja": "ソウル施設公団",
+      "ko": "서울시설공단"
+    },
+    "source": "https://www.sisul.or.kr/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg",
+    "image": "/nearby/cheonggyecheon.jpg",
+    "background": {
+      "en": "The stream runs below the street grid. If the waterside entrance is closed, continue at street level to the next bridge or stop.",
+      "zh": "溪流步道低于地面道路。如果水边入口关闭，就沿地面人行道继续走到下一座桥或下一站。",
+      "ja": "遊歩道は車道より低い位置にあります。水辺への入口が閉まっているときは地上の歩道で次の橋や目的地へ進みましょう。",
+      "ko": "하천 산책로는 도로보다 아래에 있습니다. 물가 입구가 닫혀 있으면 지상의 보도를 따라 다음 다리나 목적지로 이동하세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "seoul-city-wall-museum",
+    "name": {
+      "en": "Seoul City Wall Museum",
+      "zh": "首尔城墙博物馆",
+      "ja": "ソウル漢陽都城博物館",
+      "ko": "한양도성박물관"
+    },
+    "tip": {
+      "en": "See how fortress masonry changed across eras before walking the wall above the museum.",
+      "zh": "先看不同时期的砌墙方式，再走博物馆上方的城墙路线。",
+      "ja": "時代ごとの石積みの違いを見てから、博物館の上に続く城壁を歩きましょう。",
+      "ko": "시대에 따른 성돌 쌓기 방식의 차이를 보고 박물관 위 성곽길을 걸어 보세요."
+    },
+    "station": "동대문역",
+    "address": "종로구 율곡로 283",
+    "manager": {
+      "en": "Seoul Museum of History",
+      "zh": "首尔历史博物馆",
+      "ja": "ソウル歴史博物館",
+      "ko": "서울역사박물관"
+    },
+    "source": "https://museum.seoul.go.kr/eng/about/annex/seoulCityWallMuseum.jsp",
+    "photo": "https://en.wikipedia.org/wiki/Seoul_City_Wall_Museum",
+    "image": "/nearby/seoul-city-wall-museum.jpg",
+    "background": {
+      "en": "The galleries explain how the capital’s wall was built and maintained. Visit before the outdoor walk so you can recognize the different stonework along the route.",
+      "zh": "展厅介绍都城城墙的修筑和维护。先看展再走城墙，沿途更容易辨认不同的石砌方式。",
+      "ja": "展示では都城の建設と維持を紹介します。先に見学すると、散策中に石積みの違いを見分けやすくなります。",
+      "ko": "전시실에서는 도성의 축조와 유지 과정을 다룹니다. 산책 전에 보면 성곽길에서 석축 방식의 차이를 알아보기 쉽습니다."
+    },
+    "free": true,
+    "hours": null
+  },
+  {
+    "slug": "hyehwamun",
+    "name": {
+      "en": "Hyehwamun",
+      "zh": "惠化门",
+      "ja": "恵化門",
+      "ko": "혜화문"
+    },
+    "tip": {
+      "en": "Look up at the wooden gatehouse from the lower approach to see how the restored gateway meets the hillside.",
+      "zh": "从下方步道仰看木构门楼，能看清复建城门如何接入山坡。",
+      "ja": "下の道から木造の楼閣を見上げると、復元された門と斜面のつながりがわかります。",
+      "ko": "아래쪽 길에서 목조 문루를 올려다보면 복원된 성문이 비탈과 이어지는 모습을 볼 수 있습니다."
+    },
+    "station": "한성대입구역",
+    "address": "종로구 창경궁로 332",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://seoulcitywall.seoul.go.kr/",
+    "photo": "https://m.view.nate.com/travel/view/271539/",
+    "image": "/nearby/hyehwamun.jpg",
+    "background": {
+      "en": "The northeastern gate stands where the wall route changes elevation. It is a short outdoor stop on the route between Hyehwa and Seongbuk.",
+      "zh": "这座东北城门位于城墙路线高差变化的地方，适合安排在惠化到城北的途中短停。",
+      "ja": "北東の城門は城壁ルートの高低差が変わる地点にあります。恵化から城北へ向かう途中の立ち寄り先です。",
+      "ko": "동북쪽 성문은 성곽길의 높이가 달라지는 곳에 있습니다. 혜화에서 성북으로 가는 길에 잠시 들르기 좋습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "jangsu-village",
+    "name": {
+      "en": "Jangsu Village",
+      "zh": "长寿村",
+      "ja": "長寿村",
+      "ko": "장수마을"
+    },
+    "tip": {
+      "en": "Follow the public lanes below the wall and leave the steep residential steps unobstructed.",
+      "zh": "沿城墙下的公共巷道走，把陡窄的台阶留给通行的居民。",
+      "ja": "城壁下の公道を歩き、住宅地の急な階段をふさがないようにしましょう。",
+      "ko": "성곽 아래 공용 골목을 걷고 가파른 주택가 계단을 막지 않도록 주의하세요."
+    },
+    "station": "한성대입구역",
+    "address": "성북구 삼선교로4길",
+    "manager": null,
+    "source": "https://seoulcitywall.seoul.go.kr/",
+    "photo": "https://mediahub.seoul.go.kr/archives/2009218",
+    "image": "/nearby/jangsu-village.jpg",
+    "background": {
+      "en": "The small hillside neighborhood has tight turns and steps close to the fortress. Plan to explore on foot from the lower streets.",
+      "zh": "小村贴着城墙斜坡，巷道转角窄，台阶多。从山下街道开始步行最方便。",
+      "ja": "城壁近くの斜面に小さな住宅街が広がり、細い曲がり角や階段が続きます。下の通りから徒歩で入りましょう。",
+      "ko": "성곽 가까운 비탈에 자리해 좁은 모퉁이와 계단이 이어집니다. 아래쪽 큰길에서 걸어서 들어가세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "sungkyunkwan",
+    "name": {
+      "en": "Sungkyunkwan",
+      "zh": "成均馆",
+      "ja": "成均館",
+      "ko": "성균관"
+    },
+    "tip": {
+      "en": "Approach the historic academy from Sungkyunkwan-ro to see the traditional campus buildings at the foot of the hill.",
+      "zh": "从成均馆路走向旧学府，先看山脚的传统校舍。",
+      "ja": "成均館路から歴史ある学問所へ向かい、丘のふもとの伝統建築を眺めましょう。",
+      "ko": "성균관로에서 옛 학당으로 향해 언덕 아래의 전통 건물을 살펴보세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 성균관로 31",
+    "manager": {
+      "en": "Sungkyunkwan",
+      "zh": "成均馆",
+      "ja": "成均館",
+      "ko": "성균관"
+    },
+    "source": "https://www.skkok.com/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Myeongnyundang.jpg",
+    "image": "/nearby/sungkyunkwan.jpg",
+    "background": {
+      "en": "The historic academy taught Confucian learning in the Joseon period. Myeongnyundang is the traditional lecture hall to look for on the old grounds.",
+      "zh": "成均馆是朝鲜王朝时期的儒学教育机构，在旧院落里可留意作为讲堂的明伦堂。",
+      "ja": "朝鮮時代の儒学教育機関です。旧学舎では講堂として使われた明倫堂に注目しましょう。",
+      "ko": "조선 시대에 유학을 가르치던 교육기관입니다. 옛 경내에서 강학 공간인 명륜당을 살펴보세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "waryong-park",
+    "name": {
+      "en": "Waryong Park",
+      "zh": "卧龙公园",
+      "ja": "臥龍公園",
+      "ko": "와룡공원"
+    },
+    "tip": {
+      "en": "Follow the wall-side trail through the wooded hillside and plan for an uphill approach.",
+      "zh": "沿城墙边的林间步道走，入园前留出爬坡时间。",
+      "ja": "登りに時間を取り、木立の中を城壁沿いに歩きましょう。",
+      "ko": "오르막 시간을 넉넉히 잡고 숲속 성곽길을 걸어 보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 와룡공원길 192",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://seoulcitywall.seoul.go.kr/",
+    "photo": "https://commons.wikimedia.org/wiki/File:%EC%84%9C%EC%9A%B8_%EC%A2%85%EB%A1%9C%EA%B5%AC_%EC%99%80%EB%A3%A1%EA%B3%B5%EC%9B%90_-_panoramio.jpg",
+    "image": "/nearby/waryong-park.jpg",
+    "background": {
+      "en": "This green hillside sits near the northern section of the old wall. It makes a good break from the paved streets around Bukchon and Samcheong.",
+      "zh": "这片林地靠近旧城墙北段，走过北村、三清一带的街道后，可以来这里换一段林间路。",
+      "ja": "旧城壁の北側に近い緑の斜面です。北村や三清の舗装路から離れ、木立の道を歩けます。",
+      "ko": "옛 성곽 북쪽 구간에 가까운 녹지입니다. 북촌과 삼청동의 포장길을 걷다가 숲길로 들어서기 좋습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "bukchon-hanok-village",
+    "name": {
+      "en": "Bukchon Hanok Village",
+      "zh": "北村韩屋村",
+      "ja": "北村韓屋村",
+      "ko": "북촌한옥마을"
+    },
+    "tip": {
+      "en": "Walk the sloping lanes between tiled hanok roofs and respect the posted visiting hours on residential streets.",
+      "zh": "走在两侧铺着韩屋瓦顶的坡巷里，按住宅街现场标示的时间参观。",
+      "ja": "韓屋の瓦屋根が並ぶ坂道を歩き、住宅街に掲示された見学時間を守りましょう。",
+      "ko": "기와지붕이 이어지는 골목을 걷고 주거 구역에 게시된 방문 시간을 지켜 주세요."
+    },
+    "station": "안국역",
+    "address": "종로구 북촌로11길",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://hanok.seoul.go.kr/",
+    "photo": "https://abplasticsurgerykorea.com/ab-blog/korea-tourism-korea-travel-guide-must-visit-cities-places-cuisine-and-useful-tips-2023",
+    "image": "/nearby/bukchon-hanok-village.jpg",
+    "background": {
+      "en": "The neighborhood sits between Gyeongbokgung and Changdeokgung. The rooflines are easiest to see looking downhill along the public lanes around Gahoe-dong.",
+      "zh": "街区位于景福宫和昌德宫之间。走到嘉会洞一带的公共巷道上，顺坡往下看，韩屋瓦顶更清楚。",
+      "ja": "景福宮と昌徳宮の間にある住宅街です。嘉会洞周辺の公道で坂の下を眺めると、韓屋の屋根がよく見えます。",
+      "ko": "경복궁과 창덕궁 사이의 주거지입니다. 가회동 공용 골목에서 내리막을 바라보면 한옥 지붕이 잘 보입니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "unhyeongung",
+    "name": {
+      "en": "Unhyeongung",
+      "zh": "云岘宫",
+      "ja": "雲峴宮",
+      "ko": "운현궁"
+    },
+    "tip": {
+      "en": "Take time in the courtyards to see the wooden halls and the way the verandas open onto the grounds.",
+      "zh": "在庭院里慢慢看木构厅堂，留意外廊怎样连向院子。",
+      "ja": "中庭から木造の建物を眺め、縁側が庭へ開く造りに注目しましょう。",
+      "ko": "마당에서 목조 건물과 툇마루가 뜰로 이어지는 모습을 살펴보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 삼일대로 464",
+    "manager": {
+      "en": "Seoul Metropolitan Government",
+      "zh": "首尔特别市",
+      "ja": "ソウル特別市",
+      "ko": "서울특별시"
+    },
+    "source": "https://www.unhyeongung.or.kr/",
+    "photo": "https://www.fnnews.com/news/202605090631486070",
+    "image": "/nearby/unhyeongung.jpg",
+    "background": {
+      "en": "The residence is associated with Heungseon Daewongun and the early life of King Gojong. Its scale is closer to that of a residence than to the royal compounds nearby.",
+      "zh": "云岘宫与兴宣大院君及高宗早年的生活有关。院落保留着宅邸尺度，与周边宽阔的宫苑不同。",
+      "ja": "興宣大院君と高宗の若い頃にゆかりのある邸宅です。近隣の王宮に比べ、居住空間の規模を間近に感じられます。",
+      "ko": "흥선대원군과 고종의 어린 시절에 관련된 곳입니다. 주변 궁궐과 달리 생활하던 집의 규모를 가까이에서 볼 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "insa-dong",
+    "name": {
+      "en": "Insa-dong",
+      "zh": "仁寺洞",
+      "ja": "仁寺洞",
+      "ko": "인사동"
+    },
+    "tip": {
+      "en": "Turn off the main pedestrian street to find smaller galleries, craft shops and tea houses.",
+      "zh": "从主步行街拐进支巷，找小画廊、手工艺店和茶馆。",
+      "ja": "メインストリートから路地に入り、小さなギャラリーや工芸店、茶店を探しましょう。",
+      "ko": "큰길에서 골목으로 들어가 작은 갤러리와 공예점, 찻집을 찾아보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 인사동길",
+    "manager": null,
+    "source": "https://english.visitseoul.net/",
+    "photo": "https://www.traveloka.com/vi-vn/explore/destination/du-lich-han-quoc-thang-10/396291",
+    "image": "/nearby/insa-dong.jpg",
+    "background": {
+      "en": "The broad main lane connects smaller courtyards and shops. The side alleys make it easy to turn a short walk into a longer stop for crafts or tea.",
+      "zh": "主街串起小庭院和店铺。沿支巷慢慢走，可把短暂的街区散步延伸成一次逛工艺品和喝茶的行程。",
+      "ja": "広いメイン通りから小さな中庭や店へ入れます。路地に寄り道すると、工芸品やお茶を楽しむ時間も取れます。",
+      "ko": "넓은 중심길에서 작은 마당과 가게로 이어집니다. 골목에 들르면 짧은 산책에 공예품 구경이나 차 한 잔을 더할 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "jogyesa",
+    "name": {
+      "en": "Jogyesa",
+      "zh": "曹溪寺",
+      "ja": "曹渓寺",
+      "ko": "조계사"
+    },
+    "tip": {
+      "en": "View the main hall from the open courtyard and leave space for worshippers at the doors.",
+      "zh": "从庭院看大雄殿，把门前通道留给前来礼佛的人。",
+      "ja": "境内から大雄殿を眺め、参拝者が通れるよう入口を空けましょう。",
+      "ko": "마당에서 대웅전을 보고 예불하러 온 분들을 위해 출입구를 비워 주세요."
+    },
+    "station": "종각역",
+    "address": "종로구 우정국로 55",
+    "manager": {
+      "en": "Jogyesa Temple",
+      "zh": "曹溪寺",
+      "ja": "曹渓寺",
+      "ko": "조계사"
+    },
+    "source": "https://www.jogyesa.kr/",
+    "photo": "https://kr.hotels.com/go/south-korea/seoul-jogyesa-temple",
+    "image": "/nearby/jogyesa.jpg",
+    "background": {
+      "en": "The temple is a central site of Korea’s Jogye Order. Its courtyard is a quiet pause between the busier streets of Insadong and Jonggak.",
+      "zh": "曹溪寺是韩国曹溪宗的重要寺院。庭院正好是仁寺洞与钟阁之间可安静停留的一站。",
+      "ja": "韓国の曹渓宗を代表する寺院です。仁寺洞と鐘閣のにぎやかな通りの間で、境内に立ち寄れます。",
+      "ko": "조계종을 대표하는 사찰입니다. 인사동과 종각 사이를 걸을 때 마당에서 잠시 쉬어 갈 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "national-museum-of-korean-contemporary-history",
+    "name": {
+      "en": "National Museum of Korean Contemporary History",
+      "zh": "大韩民国历史博物馆",
+      "ja": "大韓民国歴史博物館",
+      "ko": "대한민국역사박물관"
+    },
+    "tip": {
+      "en": "Start with the permanent displays to put twentieth-century Korean events in chronological order.",
+      "zh": "先看常设展，顺着时间线梳理二十世纪的韩国历史。",
+      "ja": "常設展示から回り、20世紀の韓国の出来事を時系列でたどりましょう。",
+      "ko": "상설 전시부터 보며 20세기 한국의 주요 사건을 시간순으로 살펴보세요."
+    },
+    "station": "광화문역",
+    "address": "종로구 세종대로 198",
+    "manager": {
+      "en": "National Museum of Korean Contemporary History",
+      "zh": "大韩民国历史博物馆",
+      "ja": "大韓民国歴史博物館",
+      "ko": "대한민국역사박물관"
+    },
+    "source": "https://www.much.go.kr/ENG/contents/E01010000000.do",
+    "photo": "https://mediahub.seoul.go.kr/archives/2016713",
+    "image": "/nearby/national-museum-of-korean-contemporary-history.jpg",
+    "background": {
+      "en": "The museum is on Sejong-daero across from Gwanghwamun Square, making it a practical indoor stop before or after the palace district.",
+      "zh": "博物馆位于世宗大路、光化门广场对面，适合安排在宫殿区行程前后，作为一站室内参观。",
+      "ja": "世宗大路の光化門広場向かいにあり、宮殿地区を巡る前後に屋内で見学できます。",
+      "ko": "세종대로 광화문광장 맞은편에 있어 궁궐 일대 관람 전후에 들르기 좋습니다."
+    },
+    "free": true,
+    "hours": {
+      "en": "10:00–18:00. Wednesday and Saturday until 21:00. Last admission 30 minutes before closing.",
+      "zh": "10:00–18:00，周三、周六延长至 21:00，闭馆前 30 分钟停止入场。",
+      "ja": "10:00〜18:00。水曜・土曜は21:00まで。最終入館は閉館30分前。",
+      "ko": "10:00~18:00. 수요일과 토요일은 21:00까지이며 관람 종료 30분 전까지 입장할 수 있습니다."
+    }
+  },
+  {
+    "slug": "gyeongbokgung",
+    "name": {
+      "en": "Gyeongbokgung",
+      "zh": "景福宫",
+      "ja": "景福宮",
+      "ko": "경복궁"
+    },
+    "tip": {
+      "en": "Walk the central axis from Gwanghwamun to Geunjeongjeon before turning toward the pond and pavilion.",
+      "zh": "从光化门沿中轴线走到勤政殿，再转向池畔楼阁。",
+      "ja": "光化門から中心軸を勤政殿まで歩き、その後で池と楼閣へ向かいましょう。",
+      "ko": "광화문에서 중심축을 따라 근정전까지 걸은 뒤 연못과 누각으로 향해 보세요."
+    },
+    "station": "경복궁역",
+    "address": "종로구 사직로 161",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://kr.hotels.com/go/south-korea/seoul-gyeongbokgung-palace",
+    "image": "/nearby/gyeongbokgung.jpg",
+    "background": {
+      "en": "Gyeongbokgung was the principal palace of the Joseon dynasty. Its sequence of gates and courts is easiest to understand as you walk in from the south.",
+      "zh": "景福宫是朝鲜王朝的主要宫殿。从南面进入，能顺着门楼和庭院的次序理解整座宫殿的布局。",
+      "ja": "朝鮮王朝の正宮です。南から入ると、門と中庭が連なる宮殿の構成をたどれます。",
+      "ko": "조선 왕조의 법궁입니다. 남쪽으로 들어가면 문과 마당이 이어지는 궁궐의 구성을 읽기 쉽습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "national-folk-museum-of-korea",
+    "name": {
+      "en": "National Folk Museum of Korea",
+      "zh": "韩国国立民俗博物馆",
+      "ja": "国立民俗博物館",
+      "ko": "국립민속박물관"
+    },
+    "tip": {
+      "en": "Use the household objects and seasonal displays to explore everyday life and customs.",
+      "zh": "从生活器物和岁时展览入手，了解韩国人的日常与节令习俗。",
+      "ja": "生活道具や年中行事の展示から、暮らしと習俗をたどりましょう。",
+      "ko": "생활 도구와 세시 풍속 전시를 통해 일상의 모습과 관습을 살펴보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 삼청로 37",
+    "manager": {
+      "en": "National Folk Museum of Korea",
+      "zh": "韩国国立民俗博物馆",
+      "ja": "国立民俗博物館",
+      "ko": "국립민속박물관"
+    },
+    "source": "https://www.nfm.go.kr/english/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_National_Folk_Museum_of_Korea_in_April_2025.jpg",
+    "image": "/nearby/national-folk-museum-of-korea.jpg",
+    "background": {
+      "en": "The collections focus on how people lived across seasons and generations. Set it aside as its own museum stop on the eastern side of the palace district.",
+      "zh": "馆藏以四季生活和世代传承为主，可以把这里当作宫殿区东侧的独立博物馆来参观。",
+      "ja": "四季の暮らしや世代を越えて受け継がれた習俗を紹介します。宮殿地区の東側で、博物館単独の見学時間を取りましょう。",
+      "ko": "계절과 세대에 따른 생활 모습을 다룹니다. 궁궐 동쪽에서 따로 시간을 내어 박물관을 둘러보세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "seoul-museum-of-craft-art",
+    "name": {
+      "en": "Seoul Museum of Craft Art",
+      "zh": "首尔工艺博物馆",
+      "ja": "ソウル工芸博物館",
+      "ko": "서울공예박물관"
+    },
+    "tip": {
+      "en": "Spend time with the textiles and embroidery to see how materials shape the finished pieces.",
+      "zh": "细看织物与刺绣，留意不同材料如何影响成品。",
+      "ja": "織物や刺繍をじっくり見て、素材が作品の仕上がりにどう表れるかを見比べましょう。",
+      "ko": "직물과 자수를 천천히 보며 재료에 따라 완성품이 어떻게 달라지는지 살펴보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 율곡로3길 4",
+    "manager": {
+      "en": "Seoul Museum of Craft Art",
+      "zh": "首尔工艺博物馆",
+      "ja": "ソウル工芸博物館",
+      "ko": "서울공예박물관"
+    },
+    "source": "https://craftmuseum.seoul.go.kr/",
+    "photo": "https://world.seoul.go.kr/grand-opening-of-the-seoul-museum-of-craft-art-semoca/",
+    "image": "/nearby/seoul-museum-of-craft-art.jpg",
+    "background": {
+      "en": "The museum campus occupies former school grounds near Anguk. Check the exhibition building before setting out across the courtyard.",
+      "zh": "博物馆坐落在安国站附近的旧校址上。穿过院子前可以先确认想看的展览在哪栋楼。",
+      "ja": "安国駅近くの旧学校用地にあります。中庭を渡る前に目当ての展示棟を確認しましょう。",
+      "ko": "안국역 근처 옛 학교 터에 자리합니다. 마당을 건너기 전에 보고 싶은 전시가 열리는 동을 확인하세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "tapgol-park",
+    "name": {
+      "en": "Tapgol Park",
+      "zh": "塔谷公园",
+      "ja": "タプコル公園",
+      "ko": "탑골공원"
+    },
+    "tip": {
+      "en": "Look for the stone pagoda in its protective enclosure and the relief panels about the independence movement.",
+      "zh": "找一找保护罩里的石塔，再看记录独立运动的浮雕。",
+      "ja": "保護施設の中の石塔と、独立運動を描いたレリーフを見て回りましょう。",
+      "ko": "보호각 안의 석탑과 독립운동을 담은 부조를 찾아보세요."
+    },
+    "station": "종로3가역",
+    "address": "종로구 종로 99",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://www.jongno.go.kr/",
+    "photo": "https://www.trip.com/travel-guide/attraction/seoul/tapgol-park-99870/",
+    "image": "/nearby/tapgol-park.jpg",
+    "background": {
+      "en": "The park is closely associated with the March First independence movement. Its stone pagoda also preserves a much older layer of the site’s history.",
+      "zh": "公园与三一独立运动密切相关，园内的石塔则见证了这片土地更早的历史。",
+      "ja": "三・一独立運動と深く関わる公園です。園内の石塔には、この場所のさらに古い歴史が刻まれています。",
+      "ko": "삼일독립운동과 관련이 깊은 공원입니다. 공원 안 석탑에서는 이곳의 더 오래된 역사를 볼 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "dongmyo",
+    "name": {
+      "en": "Dongmyo",
+      "zh": "东庙",
+      "ja": "東廟",
+      "ko": "동묘"
+    },
+    "tip": {
+      "en": "Step inside the shrine precinct to see the gates and courtyard tucked behind the busy market streets.",
+      "zh": "从热闹的市集街道走进庙院，看藏在街巷后面的门楼和庭院。",
+      "ja": "にぎやかな市場通りから廟に入り、門と中庭を見て回りましょう。",
+      "ko": "시장 거리에서 사당 안으로 들어가 문과 마당을 살펴보세요."
+    },
+    "station": "동묘앞역",
+    "address": "종로구 난계로27길 84",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://www.jongno.go.kr/",
+    "photo": "https://www.orientalarchitecture.com/sid/404/korea-south/seoul/dongmyo-shrine",
+    "image": "/nearby/dongmyo.jpg",
+    "background": {
+      "en": "The shrine is dedicated to Guan Yu. Its enclosed grounds are a distinct visit amid the surrounding secondhand stalls.",
+      "zh": "东庙供奉关羽。在四周的二手摊道之间，围合的庙院是一处可单独参观的地点。",
+      "ja": "関羽をまつる廟です。古物の露店が並ぶ街の中に、囲われた境内があります。",
+      "ko": "관우를 모신 사당입니다. 중고 물건 노점이 이어지는 거리에 담장으로 둘러싸인 경내가 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "seoul-folk-flea-market",
+    "name": {
+      "en": "Seoul Folk Flea Market",
+      "zh": "首尔风物市场",
+      "ja": "ソウル風物市場",
+      "ko": "서울풍물시장"
+    },
+    "tip": {
+      "en": "Browse the indoor aisles for old household goods and look closely at condition before buying.",
+      "zh": "在室内摊道找旧日用品，购买前看清磨损和缺件。",
+      "ja": "屋内の通路で古い生活用品を探し、買う前に傷みや欠品を確認しましょう。",
+      "ko": "실내 통로에서 옛 생활용품을 둘러보고 사기 전에 물건 상태를 확인하세요."
+    },
+    "station": "신설동역",
+    "address": "동대문구 천호대로4길 21",
+    "manager": {
+      "en": "Seoul Metropolitan Government",
+      "zh": "首尔特别市",
+      "ja": "ソウル特別市",
+      "ko": "서울특별시"
+    },
+    "source": "https://www.pungmul.or.kr/",
+    "photo": "https://www.seouland.com/arti/society/society_general/8175.html",
+    "image": "/nearby/seoul-folk-flea-market.jpg",
+    "background": {
+      "en": "The market is laid out in indoor rows. Take one aisle at a time to browse the jumble of secondhand objects without missing the stalls tucked farther in.",
+      "zh": "市场摊位在室内成排布置。可以逐条过道慢慢逛，靠里面的摊位也值得看看。",
+      "ja": "屋内に売り場が列になっています。通路を一本ずつ回ると、奥にある古物の店まで見て歩けます。",
+      "ko": "실내에 점포가 줄지어 있습니다. 통로를 하나씩 돌며 안쪽에 있는 중고 물건 매장도 살펴보세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "samcheong-park",
+    "name": {
+      "en": "Samcheong Park",
+      "zh": "三清公园",
+      "ja": "三清公園",
+      "ko": "삼청공원"
+    },
+    "tip": {
+      "en": "Leave the café streets for shaded paths at the upper end of Samcheong-ro.",
+      "zh": "从咖啡馆街继续沿三清路向上，走进有树荫的园路。",
+      "ja": "カフェ街から三清路を上り、木陰の園路へ入りましょう。",
+      "ko": "카페 거리를 지나 삼청로 위쪽으로 올라가 그늘진 공원길을 걸어 보세요."
+    },
+    "station": "안국역",
+    "address": "종로구 북촌로 134-3",
+    "manager": {
+      "en": "Jongno District Office",
+      "zh": "钟路区政府",
+      "ja": "鍾路区庁",
+      "ko": "종로구청"
+    },
+    "source": "https://www.jongno.go.kr/",
+    "photo": "https://www.koreatodo.com/samcheongdong",
+    "image": "/nearby/samcheong-park.jpg",
+    "background": {
+      "en": "The park sits above the shops and cafés of Samcheong-dong. Use it for a quiet walk with a change in elevation after the neighborhood streets.",
+      "zh": "三清公园在三清洞店铺和咖啡馆的上方。逛完街巷，可上坡走一段安静的园路。",
+      "ja": "三清洞の店やカフェが並ぶ通りより高い場所にあります。街歩きのあと、坂のある静かな園路を歩けます。",
+      "ko": "삼청동 상점과 카페 거리 위쪽에 있습니다. 거리 구경을 마친 뒤 높낮이 있는 조용한 공원길을 걸을 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "gilsangsa",
+    "name": {
+      "en": "Gilsangsa",
+      "zh": "吉祥寺",
+      "ja": "吉祥寺",
+      "ko": "길상사"
+    },
+    "tip": {
+      "en": "Walk quietly between the temple buildings on the wooded Seongbuk hillside.",
+      "zh": "在城北山坡的树荫下安静地走过寺院各殿。",
+      "ja": "城北の木立に囲まれた斜面で、お堂の間を静かに歩きましょう。",
+      "ko": "성북동 숲 언덕에 자리한 절집 사이를 조용히 걸어 보세요."
+    },
+    "station": "한성대입구역",
+    "address": "성북구 선잠로5길 68",
+    "manager": {
+      "en": "Gilsangsa Temple",
+      "zh": "吉祥寺",
+      "ja": "吉祥寺",
+      "ko": "길상사"
+    },
+    "source": "https://kilsangsa.info/",
+    "photo": "https://kr.hotels.com/go/south-korea/seoul-gilsangsa-temple",
+    "image": "/nearby/gilsangsa.jpg",
+    "background": {
+      "en": "The temple compound climbs a wooded slope. The paths between buildings are a good way to see how the grounds follow the terrain.",
+      "zh": "寺院沿林木茂密的斜坡展开。穿行在殿堂之间，可以看出建筑怎样顺着山势分布。",
+      "ja": "寺院は木立の斜面に広がります。お堂の間を歩くと、境内が地形に沿って整えられているのがわかります。",
+      "ko": "절은 숲이 우거진 비탈에 펼쳐져 있습니다. 전각 사이를 걸으면 경내가 지형을 따라 배치된 모습을 볼 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "korea-furniture-museum",
+    "name": {
+      "en": "Korea Furniture Museum",
+      "zh": "韩国家具博物馆",
+      "ja": "韓国家具博物館",
+      "ko": "한국가구박물관"
+    },
+    "tip": {
+      "en": "Check the venue’s tour arrangements before heading uphill to see traditional furniture displayed in hanok buildings.",
+      "zh": "上山前先查参观场次，到韩屋里看传统家具与室内空间的搭配。",
+      "ja": "坂を上る前に見学方法を確認し、韓屋の室内で伝統家具を鑑賞しましょう。",
+      "ko": "언덕을 오르기 전에 관람 방식을 확인하고 한옥 안에 전시된 전통 가구를 살펴보세요."
+    },
+    "station": "한성대입구역",
+    "address": "성북구 대사관로 121",
+    "manager": {
+      "en": "Korea Furniture Museum",
+      "zh": "韩国家具博物馆",
+      "ja": "韓国家具博物館",
+      "ko": "한국가구박물관"
+    },
+    "source": "https://www.kofum.com/",
+    "photo": "https://www.expedia.com/Korea-Furniture-Museum-Seongbuk-gu.d553248621555784689.Vacation-Attraction",
+    "image": "/nearby/korea-furniture-museum.jpg",
+    "background": {
+      "en": "The collection pairs household furnishings with traditional architecture. Leave enough time for the hill approach and the venue’s scheduled visit.",
+      "zh": "馆内把传统家居陈设放在韩屋空间中展示。到访前要为上坡路和场馆安排的参观时段留出时间。",
+      "ja": "伝統建築の中で暮らしの家具を展示します。坂道の移動と指定された見学時間に余裕を持たせましょう。",
+      "ko": "전통 건축 안에 생활 가구를 전시합니다. 언덕을 오르는 시간과 정해진 관람 시간에 여유를 두세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "seoul-jeongneung",
+    "name": {
+      "en": "Seoul Jeongneung",
+      "zh": "首尔贞陵",
+      "ja": "ソウル貞陵",
+      "ko": "서울 정릉"
+    },
+    "tip": {
+      "en": "Follow the wooded approach to the royal tomb precinct and view the mound from the marked visitor path.",
+      "zh": "沿林间小路进入王陵区域，从游客步道看陵丘。",
+      "ja": "木立の中を王陵へ進み、見学路から墳丘を眺めましょう。",
+      "ko": "숲길을 따라 왕릉 구역으로 들어가 관람로에서 봉분을 바라보세요."
+    },
+    "station": "정릉역",
+    "address": "성북구 아리랑로19길 116",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://www.sportsq.co.kr/news/articleView.html?idxno=13954",
+    "image": "/nearby/seoul-jeongneung.jpg",
+    "background": {
+      "en": "This is the tomb of Queen Sindeok, consort of Joseon’s founder. The forested grounds give the site a markedly different setting from the central palace courtyards.",
+      "zh": "这里安葬朝鲜王朝开国君主的王妃神德王后。王陵位于林地里，步道感受与市中心宫殿的开阔院落不同。",
+      "ja": "朝鮮王朝の創始者の妃、神徳王后の陵です。木立に囲まれた敷地は、都心の宮殿の中庭とは異なる趣があります。",
+      "ko": "조선 건국 군주의 왕비인 신덕왕후의 능입니다. 숲에 둘러싸여 있어 도심 궁궐 마당과 다른 분위기를 느낄 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "ihwajang",
+    "name": {
+      "en": "Ihwajang",
+      "zh": "梨花庄",
+      "ja": "梨花荘",
+      "ko": "이화장"
+    },
+    "tip": {
+      "en": "Look for the hillside residence associated with Syngman Rhee and check access before planning an interior visit.",
+      "zh": "在山坡上找与李承晚有关的旧宅，想进室内参观的话先查开放安排。",
+      "ja": "李承晩ゆかりの邸宅を坂の途中で探し、内部を見たい場合は公開状況を確認しましょう。",
+      "ko": "언덕에서 이승만과 관련된 옛집을 찾아보고 내부 관람을 원하면 공개 여부를 확인하세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 이화장1길 32",
+    "manager": null,
+    "source": "https://seoulcitywall.seoul.go.kr/",
+    "photo": "https://en.wikipedia.org/wiki/Ihwajang",
+    "image": "/nearby/ihwajang.jpg",
+    "background": {
+      "en": "The site is part of Ihwa-dong’s modern history and lies below the wall-side trail. Pair it with the mural village on the same slope.",
+      "zh": "梨花庄是梨花洞近现代历史的一部分，位于城墙步道下方，可与同一片坡地上的壁画村一道游览。",
+      "ja": "梨花洞の近代史にゆかりがあり、城壁沿いの道の下にあります。同じ斜面にある壁画村と一緒に回れます。",
+      "ko": "이화동 근현대사와 관련된 곳으로 성곽길 아래에 있습니다. 같은 비탈에 있는 벽화마을과 이어서 걸을 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "seoul-museum-of-history",
+    "name": {
+      "en": "Seoul Museum of History",
+      "zh": "首尔历史博物馆",
+      "ja": "ソウル歴史博物館",
+      "ko": "서울역사박물관"
+    },
+    "tip": {
+      "en": "Look for the city model and compare the modern street grid with the older maps in the galleries.",
+      "zh": "找到城市模型，把现代街网和展厅里的旧地图对照起来看。",
+      "ja": "都市模型を探し、現在の街路と展示室の古地図を見比べましょう。",
+      "ko": "도시 모형을 찾아 오늘날의 도로망과 전시실의 옛 지도를 비교해 보세요."
+    },
+    "station": "광화문역",
+    "address": "종로구 새문안로 55",
+    "manager": {
+      "en": "Seoul Museum of History",
+      "zh": "首尔历史博物馆",
+      "ja": "ソウル歴史博物館",
+      "ko": "서울역사박물관"
+    },
+    "source": "https://museum.seoul.go.kr/",
+    "photo": "https://www.viator.com/ja-JP/blog/Must-See-Museums-in-Seoul/l28622",
+    "image": "/nearby/seoul-museum-of-history.jpg",
+    "background": {
+      "en": "The collections trace how Seoul grew from the walled capital into a metropolis. Put this museum early in a trip if you want context for the gates, markets and palace streets.",
+      "zh": "馆藏呈现首尔从城墙环绕的都城发展成大都市的过程。旅行初期先看这里，之后再走城门、市场和宫殿街区会更容易理解。",
+      "ja": "城壁に囲まれた都から大都市へと発展した歴史を紹介します。城門、市場、宮殿街を巡る前に立ち寄ると、街の成り立ちがわかります。",
+      "ko": "성곽 도시에서 대도시로 성장한 서울의 역사를 다룹니다. 성문과 시장, 궁궐 거리로 가기 전에 보면 도시의 형성을 이해하기 좋습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "sewoon-sangga",
+    "name": {
+      "en": "Sewoon Sangga",
+      "zh": "世运商街",
+      "ja": "世運商街",
+      "ko": "세운상가"
+    },
+    "tip": {
+      "en": "Walk the public deck above the electronics shops and look along the streets from the raised level.",
+      "zh": "走上电子商铺上方的公共步道，从高处看两侧街巷。",
+      "ja": "電子部品店の上にある公共デッキを歩き、高い位置から通りを眺めましょう。",
+      "ko": "전자 상가 위 공용 보행 데크를 걸으며 높아진 눈높이에서 양옆의 거리를 바라보세요."
+    },
+    "station": "종로3가역",
+    "address": "종로구 청계천로 159",
+    "manager": null,
+    "source": "https://english.visitseoul.net/",
+    "photo": "https://news.nate.com/view/20230518n02358",
+    "image": "/nearby/sewoon-sangga.jpg",
+    "background": {
+      "en": "Electronics workshops and shops give the building its character. Street-level passages offer a view of the working neighborhood if you keep to the lower level.",
+      "zh": "电子维修作坊和商铺构成了这里的特色。只走地面层，也能沿公共通道看到商户日常营业的街区。",
+      "ja": "電器店や修理工房がこの建物の特色です。上階へ行かなくても、地上の通路から商店街の様子を見て回れます。",
+      "ko": "전자 수리점과 상가가 건물의 특징입니다. 위층에 오르지 않아도 지상 통로에서 가게들이 일하는 모습을 볼 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "ikseon-dong",
+    "name": {
+      "en": "Ikseon-dong",
+      "zh": "益善洞",
+      "ja": "益善洞",
+      "ko": "익선동"
+    },
+    "tip": {
+      "en": "Follow one of the narrow alleys through the low hanok blocks and choose a café once the queues are visible.",
+      "zh": "从窄巷穿过低矮的韩屋街区，看清排队情况再选一家咖啡馆。",
+      "ja": "低い韓屋が並ぶ路地を抜け、行列の様子を見てから入るカフェを選びましょう。",
+      "ko": "낮은 한옥이 모여 있는 골목을 지나며 대기 줄을 보고 들를 카페를 고르세요."
+    },
+    "station": "종로3가역",
+    "address": "종로구 수표로28길",
+    "manager": null,
+    "source": "https://english.visitseoul.net/",
+    "photo": "https://commons.wikimedia.org/wiki/File:View_of_Ikseon-dong_from_National_Tax_Service_Jongno_District_Office.jpg",
+    "image": "/nearby/ikseon-dong.jpg",
+    "background": {
+      "en": "The compact hanok blocks mix small restaurants, cafés and shops. The lanes are tight, so save time by deciding on a meeting point outside the busiest alley.",
+      "zh": "紧凑的韩屋街区里聚集了小餐馆、咖啡馆和商店。巷道较窄，结伴游览时可把会合点约在最拥挤的巷子外。",
+      "ja": "コンパクトな韓屋街に飲食店やカフェ、ショップが並びます。路地が狭いため、集合場所は混み合う通りの外に決めておきましょう。",
+      "ko": "좁은 한옥 골목에 작은 식당과 카페, 가게가 모여 있습니다. 일행과 만날 때는 가장 붐비는 골목 밖에 약속 장소를 잡으세요."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "myeongdong-cathedral",
+    "name": {
+      "en": "Myeongdong Cathedral",
+      "zh": "明洞圣堂",
+      "ja": "明洞聖堂",
+      "ko": "명동대성당"
+    },
+    "tip": {
+      "en": "Climb the approach to see the brick façade and check service times before going inside.",
+      "zh": "沿坡道走到教堂前，看砖砌立面，进门前先查弥撒时间。",
+      "ja": "坂を上ってレンガ造りの正面を見上げ、入堂前にミサの時間を確認しましょう。",
+      "ko": "언덕길을 올라 벽돌 정면을 보고 내부에 들어가기 전에 미사 시간을 확인하세요."
+    },
+    "station": "명동역",
+    "address": "중구 명동길 74",
+    "manager": {
+      "en": "Roman Catholic Archdiocese of Seoul",
+      "zh": "天主教首尔总教区",
+      "ja": "カトリックソウル大司教区",
+      "ko": "천주교 서울대교구"
+    },
+    "source": "https://www.mdsd.or.kr/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Myeongdong_Cathedral_01_%28cropped%29.jpg",
+    "image": "/nearby/myeongdong-cathedral.jpg",
+    "background": {
+      "en": "The brick Gothic church stands above the busy shopping streets. The forecourt offers space to step back and see the tower as a whole.",
+      "zh": "砖砌哥特式教堂位于商业街上方，走到前庭可以后退几步，看清整座钟楼。",
+      "ja": "レンガ造りのゴシック教会が商店街より高い場所に建っています。前庭から離れて見ると塔全体が見渡せます。",
+      "ko": "벽돌 고딕 양식의 성당이 번화한 쇼핑 거리 위쪽에 있습니다. 앞마당에서 몇 걸음 물러서면 탑 전체를 볼 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "namdaemun",
+    "name": {
+      "en": "Namdaemun",
+      "zh": "崇礼门",
+      "ja": "崇礼門",
+      "ko": "숭례문"
+    },
+    "tip": {
+      "en": "Pause on the public approach to see the stone base and timber pavilion above the arched passage.",
+      "zh": "在公共步道停下，看拱门上方的木构门楼和下方的石砌基座。",
+      "ja": "公道からアーチの上に載る木造楼閣と石積みの台座を眺めましょう。",
+      "ko": "공용 보행로에서 홍예 위의 목조 문루와 아래 석축을 함께 바라보세요."
+    },
+    "station": "회현역",
+    "address": "중구 세종대로 40",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://commons.wikimedia.org/wiki/File:Sungnyemun_Gate%2C_front%2C_2013.jpg",
+    "image": "/nearby/namdaemun.jpg",
+    "background": {
+      "en": "Sungnyemun was the main southern gate of the walled capital. The gate and Namdaemun Market make distinct stops on the same walk.",
+      "zh": "崇礼门曾是都城南面的主要城门。城门和南大门市场可以排在同一段步行行程中，分别停留。",
+      "ja": "崇礼門は都城の正南門でした。城門と南大門市場は同じ散策で続けて立ち寄れます。",
+      "ko": "숭례문은 옛 도성의 정남문입니다. 걸어서 둘러볼 때 성문과 남대문시장을 각각 들르기 좋습니다."
+    },
+    "free": false,
+    "hours": null
+  },
+  {
+    "slug": "deoksugung",
+    "name": {
+      "en": "Deoksugung",
+      "zh": "德寿宫",
+      "ja": "徳寿宮",
+      "ko": "덕수궁"
+    },
+    "tip": {
+      "en": "Enter from Daehanmun and compare the traditional halls with the stone façade of Seokjojeon.",
+      "zh": "从大汉门入宫，对照传统宫殿和石造殿的石砌立面。",
+      "ja": "大漢門から入り、伝統的な宮殿と石造殿の石の外壁を見比べましょう。",
+      "ko": "대한문으로 들어가 전통 전각과 석조전의 석조 외벽을 비교해 보세요."
+    },
+    "station": "시청역",
+    "address": "중구 세종대로 99",
+    "manager": {
+      "en": "Korea Heritage Service, Royal Palaces and Tombs Center",
+      "zh": "韩国国家遗产厅宫陵遗址本部",
+      "ja": "韓国国家遺産庁 宮陵遺跡本部",
+      "ko": "국가유산청 궁능유적본부"
+    },
+    "source": "https://royal.khs.go.kr/ENG/",
+    "photo": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg",
+    "image": "/nearby/deoksugung.jpg",
+    "background": {
+      "en": "The palace’s mixture of Korean and Western buildings reflects the Korean Empire period. The stone-wall lane outside makes a natural continuation after a visit.",
+      "zh": "宫内并存的韩式和西式建筑反映了大韩帝国时期的历史，出宫后可以接着走外侧的石墙路。",
+      "ja": "韓国式と西洋式の建物が並び、大韓帝国期の歴史を伝えています。見学後は宮殿の外の石垣道へ足を延ばせます。",
+      "ko": "한식과 서양식 건축이 함께 있어 대한제국기 역사를 보여 줍니다. 관람을 마친 뒤에는 바깥 돌담길로 이어 걸을 수 있습니다."
+    },
+    "free": false,
+    "hours": null
+  }
+]

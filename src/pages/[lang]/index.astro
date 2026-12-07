@@ -19,13 +19,14 @@ import MapEmbed from '../../components/MapEmbed.astro';
 import DeepDive from '../../components/DeepDive.astro';
 import Downloads from '../../components/Downloads.astro';
 import FAQ from '../../components/FAQ.astro';
+import { labels, type NearbyLanguage } from '../../data/nearby';
 import { getI18n, languagesList } from '../../i18n/ui';
 
 export function getStaticPaths() {
   return languagesList.map((lang) => ({ params: { lang } }));
 }
 
-const { messages } = getI18n(Astro.url);
+const { messages, lang } = getI18n(Astro.url);
 const faq = messages.faq;
 const faqLd = (() => {
   const categories = faq?.categories ?? [];
@@ -51,6 +52,9 @@ const faqLd = (() => {
   <Hero />
   <QuickFactsDashboard />
   <Intro />
+  <div class="max-w-6xl mx-auto px-4 py-5">
+    <a class="font-semibold underline underline-offset-4" href={`/${lang}/nearby/`}>{labels[lang as NearbyLanguage].nearby}</a>
+  </div>
   <HumanitiesDossier />
   <DeepDive />
   <Transport />

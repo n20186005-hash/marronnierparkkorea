@@ -1,0 +1,108 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { buildAlternates, languagesList } from '../../../i18n/ui';
+import { labels, nearby, stationLabel, visitCopy, type NearbyLanguage } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) => nearby.map((place) => ({
+    params: { lang, slug: place.slug }, props: { place },
+  })));
+}
+
+const { place } = Astro.props;
+const lang = Astro.params.lang as NearbyLanguage;
+const copy = labels[lang];
+const visit = visitCopy[lang];
+const { name, tip, station, address, image, photo, source, manager, free, background, hours } = place;
+const title = name[lang];
+const admission = {
+  en: ['Admission', 'Free entry'],
+  zh: ['门票', '免费参观'],
+  ja: ['入場料', '無料'],
+  ko: ['입장료', '무료'],
+}[lang];
+const hoursLabel = { en: 'Opening hours', zh: '开放时间', ja: '開館・開園時間', ko: '운영 시간' }[lang];
+const path = `nearby/${place.slug}`;
+const hub = `/${lang}/nearby/`;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`서울 ${address} ${name.ko}`)}`;
+const links = nearby.filter((other) => other.slug !== place.slug && other.station === station).slice(0, 3);
+const canonical = buildAlternates(path)[lang];
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: title,
+  alternateName: name.ko,
+  description: tip[lang],
+  url: canonical,
+  image: new URL(image, canonical).href,
+  hasMap: map,
+  ...(free ? { isAccessibleForFree: true } : {}),
+  address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: 'Seoul', addressCountry: 'KR' },
+};
+const questions = [
+  [copy.byTrain, stationLabel(station, lang)],
+  [copy.onMap, '서울 ' + address + ' ' + name.ko],
+  [copy.tickets, copy.plan],
+  [visit.photoTip, tip[lang]],
+  [visit.combine, links.map((other) => other.name[lang]).join(lang === 'en' ? ', ' : ' · ') || copy.nearby],
+];
+---
+<BaseLayout title={`${title} · ${copy.nearby} | ${copy.home}`} description={tip[lang]} path={path} socialImage={ld.image} parkMetadata={false}>
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+  <article class="max-w-5xl mx-auto px-4 py-10 space-y-8">
+    <a class="underline" href={hub}>{copy.nearby}</a>
+    <header class="space-y-4">
+      <h1 class="text-4xl md:text-5xl font-semibold">{title}</h1>
+      <p class="text-lg">{tip[lang]}</p>
+      {hours && <p>{hours[lang]}</p>}
+      <a class="underline" href={map}>{copy.maps}</a>
+      <figure class="space-y-2">
+        <img src={image} alt={title} width="800" height="450" fetchpriority="high" class="w-full max-h-[32rem] object-contain rounded-xl bg-[var(--bg-tertiary)]" />
+        <figcaption class="text-sm"><a class="underline" href={photo}>{copy.photo}</a></figcaption>
+      </figure>
+    </header>
+    <section class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-4">
+      <h2 class="text-2xl font-semibold">{copy.facts}</h2>
+      <dl class="space-y-3">
+        {manager && <div><dt class="font-semibold">{copy.operator}</dt><dd>{manager[lang]}</dd></div>}
+        <div><dt class="font-semibold">{copy.name}</dt><dd lang="ko">{name.ko}</dd></div>
+        <div><dt class="font-semibold">{visit.address}</dt><dd lang="ko">{address}</dd></div>
+        <div><dt class="font-semibold">{copy.station}</dt><dd><a class="underline" href={`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(station + ' 서울')}&destination=${encodeURIComponent('서울 ' + address + ' ' + name.ko)}&travelmode=walking`}>{stationLabel(station, lang)}</a></dd></div>
+        {hours && <div><dt class="font-semibold">{hoursLabel}</dt><dd>{hours[lang]}</dd></div>}
+        {free && <div><dt class="font-semibold">{admission[0]}</dt><dd>{admission[1]}</dd></div>}
+        <div><dt class="font-semibold">{copy.before}</dt><dd>{copy.plan} <a class="underline" href={source}>{copy.official}</a></dd></div>
+      </dl>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{visit.highlight}</h2>
+      <p>{background[lang]}</p>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{visit.route}</h2>
+      <ol class="list-decimal pl-6 space-y-2">
+        <li>{visit.start}</li><li>{tip[lang]}</li><li>{visit.stop}</li>
+      </ol>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.reviews}</h2>
+      <a class="underline" href={map}>{copy.read}</a>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.faq}</h2>
+      {questions.map(([question, answer], index) => (
+        <details class="rounded-lg border border-[var(--border-color)] p-4">
+          <summary class="font-semibold cursor-pointer">{question}</summary>
+          <p class="mt-2" lang={index === 1 ? 'ko' : undefined}>{answer}</p>
+        </details>
+      ))}
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.onward}</h2>
+      <ul class="flex flex-wrap gap-4">
+        <li><a class="underline" href={`/${lang}/`}>{copy.home}</a></li>
+        {links.map((other) => <li><a class="underline" href={`${hub}${other.slug}/`}>{other.name[lang]}</a></li>)}
+        <li><a class="underline" href={hub}>{copy.nearby}</a></li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>
