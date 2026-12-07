@@ -48,7 +48,8 @@
       "zh": "在山脊步道上，把弯曲城墙与钟路屋顶摄入同一画面。",
       "ja": "尾根道から城壁の曲線と鍾路の屋根を同じ画面に収めます。",
       "ko": "능선길에서 굽은 성곽과 종로 지붕을 한 화면에 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "ihwa-mural-village",
@@ -89,7 +90,8 @@
       "zh": "选较宽的坡道向下拍，让壁画、屋顶和远处天际线形成层次。",
       "ja": "幅の広い坂道から下を向き、壁画と屋根、その奥の街並みを重ねます。",
       "ko": "넓은 골목에서 내리막 쪽 벽화와 지붕, 먼 도심을 겹쳐 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "daehangno",
@@ -130,7 +132,8 @@
       "zh": "站在人行道拍剧场招牌和演出海报，给购票队伍留出通道。",
       "ja": "歩道から劇場の看板とポスターを写し、チケットの列を避けましょう。",
       "ko": "인도에서 극장 간판과 공연 포스터를 담고 매표 대기 줄은 비워 주세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "changgyeonggung",
@@ -154,7 +157,7 @@
       "ja": "韓国国家遺産庁 宮陵遺跡本部",
       "ko": "국가유산청 궁능유적본부"
     },
-    "source": "https://royal.khs.go.kr/ENG/",
+    "source": "https://royal.khs.go.kr/ENG/contents/E702000000.do?schGroupCode=cgg",
     "photo": "https://commons.wikimedia.org/wiki/File:%EC%B0%BD%EA%B2%BD%EA%B6%81_%EC%A0%95%EB%A9%B4_%EC%A0%84%EA%B2%BD1_%282014%29.jpg",
     "image": "/nearby/changgyeonggung.jpg",
     "background": {
@@ -164,7 +167,12 @@
       "ko": "정형적인 궁궐 마당과 춘당지 주변의 열린 정원이 어우러집니다. 돌이 깔린 마당에서 나무가 있는 길로 옮겨 가면 차이가 뚜렷합니다."
     },
     "free": false,
-    "hours": null,
+    "hours": {
+      "en": "09:00–21:00, last entry 20:00. Normally closed Monday.",
+      "zh": "09:00–21:00，20:00 停止入场。通常周一休宫。",
+      "ja": "09:00〜21:00、最終入場20:00。原則月曜休宮。",
+      "ko": "09:00~21:00, 입장 마감 20:00. 통상 월요일 휴궁입니다."
+    },
     "approach": {
       "en": "Head west from Hyehwa toward Changgyeonggung-ro and use Honghwamun. Continue from the palace courts to Chundangji.",
       "zh": "从惠化往西走到昌庆宫路，经弘化门入宫，由殿前庭院步行到春塘池。",
@@ -176,7 +184,8 @@
       "zh": "在进宫步道正拍弘化门，再到池边步道找树影倒映。",
       "ja": "参道から弘化門を正面に撮り、池沿いでは木々の反射を探します。",
       "ko": "접근로에서 홍화문 정면을 담고 연못길에서 나무가 비치는 모습을 찾아보세요."
-    }
+    },
+    "adultFeeKrw": 1000
   },
   {
     "slug": "changdeokgung",
@@ -200,7 +209,7 @@
       "ja": "韓国国家遺産庁 宮陵遺跡本部",
       "ko": "국가유산청 궁능유적본부"
     },
-    "source": "https://royal.khs.go.kr/ENG/",
+    "source": "https://royal.khs.go.kr/ENG/contents/E702000000.do?schGroupCode=cdg&schGroupCodeNm=Changdeokgung%3Cbr%3EPalace",
     "photo": "https://spanish.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=71139",
     "image": "/nearby/changdeokgung.jpg",
     "background": {
@@ -222,7 +231,8 @@
       "zh": "站在仁政殿庭院边缘，斜拍石铺院地、正殿和侧廊屋顶。",
       "ja": "仁政殿の中庭の端から石畳越しに正殿と脇の屋根を斜めに収めます。",
       "ko": "인정전 마당 가장자리에서 돌바닥 너머 정전과 양옆 지붕을 비스듬히 담아 보세요."
-    }
+    },
+    "adultFeeKrw": 3000
   },
   {
     "slug": "jongmyo",
@@ -246,7 +256,7 @@
       "ja": "韓国国家遺産庁 宮陵遺跡本部",
       "ko": "국가유산청 궁능유적본부"
     },
-    "source": "https://royal.khs.go.kr/ENG/",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?menuSn=351&vcontsId=94412",
     "photo": "https://www.heritage.go.kr/heri/gungDetail/gogungDetail.do?detail_code=19&gung_number=5&language=eng&serial_number=62",
     "image": "/nearby/jongmyo.jpg",
     "background": {
@@ -256,7 +266,12 @@
       "ko": "조선 왕실의 신주를 모시는 사당입니다. 길게 뻗은 지붕과 반복되는 칸이 정전의 특징입니다."
     },
     "free": false,
-    "hours": null,
+    "hours": {
+      "en": "09:00–18:00 in February–May and September–October, 09:00–18:30 in June–August, 09:00–17:30 in November–January. Normally closed Tuesdays.",
+      "zh": "2–5 月及 9–10 月 09:00–18:00，6–8 月 09:00–18:30，11 月至次年 1 月 09:00–17:30。通常周二闭馆。",
+      "ja": "2〜5月と9〜10月は09:00〜18:00、6〜8月は09:00〜18:30、11〜1月は09:00〜17:30。原則火曜休館。",
+      "ko": "2~5월과 9~10월 09:00~18:00, 6~8월 09:00~18:30, 11~1월 09:00~17:30. 통상 화요일 휴관입니다."
+    },
     "approach": {
       "en": "From Jongno 3-ga, follow Jongno east to the signed forecourt and the shrine’s visitor entrance.",
       "zh": "从钟路三街站沿钟路向东，穿过有指示牌的前广场到宗庙入口。",
@@ -268,7 +283,8 @@
       "zh": "在开放的参观区域斜拍祭殿长立面，让排列的柱子形成节奏。",
       "ja": "見学できる広場から、祭殿の長い正面に並ぶ柱を撮ります。",
       "ko": "관람 구역에서 정전의 긴 정면을 따라 반복되는 기둥을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": 1000
   },
   {
     "slug": "heunginjimun",
@@ -314,7 +330,8 @@
       "zh": "到城墙博物馆一侧的开阔位置拍城门外的瓮城。",
       "ja": "城壁博物館側の開けた場所から、城門を囲む外壁を収めます。",
       "ko": "한양도성박물관 쪽 열린 공간에서 성문을 감싼 옹성을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "dongdaemun-design-plaza",
@@ -360,7 +377,8 @@
       "zh": "站在步行广场沿弧形金属外墙斜拍，让建筑边缘贯穿画面。",
       "ja": "歩行者広場から金属の曲面に沿って撮ると、建物の輪郭が画面を横切ります。",
       "ko": "보행 광장에서 금속 외벽을 따라 프레임을 잡으면 곡선이 화면을 가로지릅니다."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "gwangjang-market",
@@ -401,7 +419,8 @@
       "zh": "站在过道边拍有顶通道纵深，近拍摊主前先问一句。",
       "ja": "通路の端から屋根と店の奥行きを撮り、店主を近くから写す時は一声かけましょう。",
       "ko": "통로 가장자리에서 시장의 깊이를 담고 상인을 가까이 찍기 전에는 양해를 구하세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "cheonggyecheon",
@@ -447,7 +466,8 @@
       "zh": "下到水边前，先在桥上人行道顺水流方向拍河道和两岸建筑。",
       "ja": "水辺に下りる前に橋の歩道から下流を向き、水路と建物を入れて撮ります。",
       "ko": "내려가기 전에 다리 보도에서 하류 쪽 물길과 양쪽 건물을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "seoul-city-wall-museum",
@@ -481,7 +501,12 @@
       "ko": "전시실에서는 도성의 축조와 유지 과정을 다룹니다. 산책 전에 보면 성곽길에서 석축 방식의 차이를 알아보기 쉽습니다."
     },
     "free": true,
-    "hours": null,
+    "hours": {
+      "en": "09:00–18:00. Closed Mondays and January 1.",
+      "zh": "09:00–18:00。周一与 1 月 1 日闭馆。",
+      "ja": "09:00〜18:00。月曜と1月1日は休館。",
+      "ko": "09:00~18:00. 월요일과 1월 1일은 휴관합니다."
+    },
     "approach": {
       "en": "From Dongdaemun Station head toward Heunginjimun Park and enter the museum in the Seoul Design Support Center.",
       "zh": "从东大门站走向兴仁之门公园，到首尔设计支援中心内的博物馆。",
@@ -493,7 +518,8 @@
       "zh": "从正对博物馆的园路拍现代馆体和通往城墙的坡地。",
       "ja": "博物館に面する園路から、現代的な外観と城壁へ続く斜面を写します。",
       "ko": "박물관 맞은편 공원길에서 현대적인 외관과 성곽으로 이어지는 비탈을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "hyehwamun",
@@ -539,7 +565,8 @@
       "zh": "从下方步道仰拍石拱及上方复建的木构门楼。",
       "ja": "下の歩道から石のアーチ越しに復元された木造楼閣を見上げます。",
       "ko": "아래쪽 접근로에서 돌 홍예 위로 복원된 목조 문루를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "jangsu-village",
@@ -580,7 +607,8 @@
       "zh": "站在公共巷道转角顺坡取景，拍出屋顶与城墙的高差。",
       "ja": "公道の曲がり角から斜面に沿って、屋根と城壁の高低差を撮ります。",
       "ko": "공용 골목 모퉁이에서 비탈을 따라 지붕과 성곽의 높이 차이를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "sungkyunkwan",
@@ -626,7 +654,8 @@
       "zh": "在明伦堂院落边缘拍讲堂及外廊。",
       "ja": "明倫堂の中庭の端から講堂と縁側を収めます。",
       "ko": "명륜당 마당 가장자리에서 강당과 툇마루를 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "waryong-park",
@@ -672,7 +701,8 @@
       "zh": "在园路的开阔处把林木与城墙同框。",
       "ja": "園路が開ける場所から、木立と城壁を一緒に写します。",
       "ko": "공원길의 트인 곳에서 성곽과 나무를 한 화면에 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "bukchon-hanok-village",
@@ -718,7 +748,8 @@
       "zh": "在较宽的公共巷道向下拍排开的瓦檐，给民居门口留出通路。",
       "ja": "広めの公道から坂下の瓦屋根を撮り、民家の出入口を空けましょう。",
       "ko": "넓은 공용 골목에서 내리막의 기와 처마를 담되 주택 출입구는 비워 주세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "unhyeongung",
@@ -742,7 +773,7 @@
       "ja": "ソウル特別市",
       "ko": "서울특별시"
     },
-    "source": "https://www.unhyeongung.or.kr/",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=111253",
     "photo": "https://www.fnnews.com/news/202605090631486070",
     "image": "/nearby/unhyeongung.jpg",
     "background": {
@@ -751,7 +782,7 @@
       "ja": "興宣大院君と高宗の若い頃にゆかりのある邸宅です。近隣の王宮に比べ、居住空間の規模を間近に感じられます。",
       "ko": "흥선대원군과 고종의 어린 시절에 관련된 곳입니다. 주변 궁궐과 달리 생활하던 집의 규모를 가까이에서 볼 수 있습니다."
     },
-    "free": false,
+    "free": true,
     "hours": null,
     "approach": {
       "en": "From Anguk head south on Samil-daero and look for the lower timber gate of the residence.",
@@ -764,7 +795,8 @@
       "zh": "从院落边缘拍低矮外廊如何接入开阔庭院。",
       "ja": "中庭の端から低い縁側と地面のつながりを写します。",
       "ko": "마당 가장자리에서 낮은 툇마루와 열린 마당의 관계를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "insa-dong",
@@ -805,7 +837,8 @@
       "zh": "站在主街一侧拍手工艺店门面和传统风格的招牌。",
       "ja": "メイン通りの端から工芸店の店先と昔ながらの看板を写します。",
       "ko": "큰길 가장자리에서 공예점 입구와 전통적인 간판을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "jogyesa",
@@ -851,7 +884,8 @@
       "zh": "从开阔院落能拍清大雄殿檐下的彩绘斗拱。",
       "ja": "開けた境内から大雄殿の軒下にある彩色の組物を写せます。",
       "ko": "열린 마당에서 대웅전 처마 밑 단청과 공포를 담을 수 있습니다."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "national-museum-of-korean-contemporary-history",
@@ -902,7 +936,8 @@
       "zh": "在广场公共步道拍博物馆立面及周围城市空间。",
       "ja": "広場の歩道から博物館正面と周囲の都市空間を写します。",
       "ko": "광장의 공용 보도에서 박물관 정면과 주변 도시 공간을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "gyeongbokgung",
@@ -926,7 +961,7 @@
       "ja": "韓国国家遺産庁 宮陵遺跡本部",
       "ko": "국가유산청 궁능유적본부"
     },
-    "source": "https://royal.khs.go.kr/ENG/",
+    "source": "https://royal.khs.go.kr/ENG/contents/E702000000.do",
     "photo": "https://kr.hotels.com/go/south-korea/seoul-gyeongbokgung-palace",
     "image": "/nearby/gyeongbokgung.jpg",
     "background": {
@@ -936,7 +971,12 @@
       "ko": "조선 왕조의 법궁입니다. 남쪽으로 들어가면 문과 마당이 이어지는 궁궐의 구성을 읽기 쉽습니다."
     },
     "free": false,
-    "hours": null,
+    "hours": {
+      "en": "Opens at 09:00. Closes at 17:00 in November–February, 18:00 in March–May and September–October, and 18:30 in June–August. Normally closed Tuesdays.",
+      "zh": "09:00 开门。11 月至次年 2 月 17:00 关门，3–5 月及 9–10 月 18:00，6–8 月 18:30。通常周二休宫。",
+      "ja": "09:00開門。11〜2月は17:00、3〜5月と9〜10月は18:00、6〜8月は18:30まで。原則火曜休宮。",
+      "ko": "09:00에 문을 엽니다. 11~2월 17:00, 3~5월과 9~10월 18:00, 6~8월 18:30에 닫습니다. 통상 화요일 휴궁입니다."
+    },
     "approach": {
       "en": "From Gyeongbokgung Station follow palace signs to the grounds; for the full south-to-north approach start outside Gwanghwamun.",
       "zh": "从景福宫站按宫殿指示前往，想走完整中轴线可从光化门外开始。",
@@ -948,7 +988,8 @@
       "zh": "站在勤政殿前庭一侧，让品阶石、殿顶与远山层层入画。",
       "ja": "勤政殿の中庭の脇から品階石、屋根、山並みを奥行きのある構図で収めます。",
       "ko": "근정전 마당 옆에서 품계석과 지붕, 산을 깊이감 있게 담아 보세요."
-    }
+    },
+    "adultFeeKrw": 3000
   },
   {
     "slug": "national-folk-museum-of-korea",
@@ -972,7 +1013,7 @@
       "ja": "国立民俗博物館",
       "ko": "국립민속박물관"
     },
-    "source": "https://www.nfm.go.kr/english/",
+    "source": "https://nfm.go.kr/english/subIndex/475.do",
     "photo": "https://commons.wikimedia.org/wiki/File:Main_entrance_of_the_National_Folk_Museum_of_Korea_in_April_2025.jpg",
     "image": "/nearby/national-folk-museum-of-korea.jpg",
     "background": {
@@ -981,8 +1022,13 @@
       "ja": "四季の暮らしや世代を越えて受け継がれた習俗を紹介します。宮殿地区の東側で、博物館単独の見学時間を取りましょう。",
       "ko": "계절과 세대에 따른 생활 모습을 다룹니다. 궁궐 동쪽에서 따로 시간을 내어 박물관을 둘러보세요."
     },
-    "free": false,
-    "hours": null,
+    "free": true,
+    "hours": {
+      "en": "March–October 09:00–18:00 (Wednesday until 20:00). November–February 09:00–17:00. Last entry one hour before closing.",
+      "zh": "3–10 月 09:00–18:00，周三延至 20:00。11 月至次年 2 月 09:00–17:00。闭馆前一小时停止入场。",
+      "ja": "3〜10月 09:00〜18:00（水曜は20:00まで）、11〜2月 09:00〜17:00。最終入館は閉館1時間前。",
+      "ko": "3~10월 09:00~18:00(수요일은 20:00까지), 11~2월 09:00~17:00. 입장 마감은 폐관 한 시간 전입니다."
+    },
     "approach": {
       "en": "From Anguk walk toward Samcheong-ro and use the museum’s signed pedestrian entrance.",
       "zh": "从安国站步行到三清路，由有指示的博物馆人行入口进入。",
@@ -994,7 +1040,8 @@
       "zh": "在入口院地稍微后退，把塔楼与较低的翼楼同时拍进画面。",
       "ja": "入口の敷地で少し離れ、博物館の塔と低い両翼を収めます。",
       "ko": "입구 쪽에서 물러서 박물관의 높은 탑과 낮은 건물을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "seoul-museum-of-craft-art",
@@ -1040,7 +1087,8 @@
       "zh": "进馆看工艺品前，在公共院落拍旧校舍的成组立面。",
       "ja": "工芸の展示を見る前に、共用の中庭から旧校舎の並びを写します。",
       "ko": "공예 전시를 보기 전에 공용 마당에서 옛 학교 건물을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "tapgol-park",
@@ -1086,7 +1134,8 @@
       "zh": "在八角亭旁步道拍亭顶及周围园景。",
       "ja": "八角亭の脇の園路から、亭の屋根と周囲の庭を一緒に写します。",
       "ko": "팔각정 옆 산책로에서 정자 지붕과 공원 풍경을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "dongmyo",
@@ -1132,7 +1181,8 @@
       "zh": "从开阔庭院拍低围墙与庙殿木构屋顶。",
       "ja": "中庭から低い囲いと廟の木造の屋根を見比べて写します。",
       "ko": "열린 마당에서 낮은 담과 사당의 목조 지붕을 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "seoul-folk-flea-market",
@@ -1178,7 +1228,8 @@
       "zh": "入口外的空地适合拍市场招牌，近拍摊位物件前先问摊主。",
       "ja": "入口前の広がりから市場の看板を撮り、商品を近くから写す時は店主に声をかけましょう。",
       "ko": "입구 앞 공간에서 시장 간판을 담고 물건을 가까이 찍기 전에는 상인에게 물어보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "samcheong-park",
@@ -1224,7 +1275,8 @@
       "zh": "从入口步道用刻字石作前景、林木作背景。",
       "ja": "入口の道から公園名の石を手前に、木立を背景に入れます。",
       "ko": "입구 길에서 공원 이름이 새겨진 돌을 앞에 두고 뒤로 나무를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "gilsangsa",
@@ -1270,7 +1322,8 @@
       "zh": "站在殿外寺院小道，从山坡枝叶之间取景木构屋檐。",
       "ja": "堂の外の道から、斜面の木々越しに木造の軒を写します。",
       "ko": "전각 밖 길에서 비탈의 나뭇잎 사이로 목조 처마를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "korea-furniture-museum",
@@ -1316,7 +1369,8 @@
       "zh": "先问导览人员拍摄规则，再从允许停留的院落角度拍韩屋屋顶。",
       "ja": "案内係に撮影ルールを確認し、許可された中庭の位置から韓屋の屋根を写します。",
       "ko": "안내자에게 촬영 규정을 묻고 허용된 마당 위치에서 한옥 지붕을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "seoul-jeongneung",
@@ -1362,7 +1416,8 @@
       "zh": "在指定观景线取景，把树林、礼仪道路与陵丘放在同一个纵深画面。",
       "ja": "指定の見学位置から、木立と祭礼の道を墳丘へ向けて奥行きのある構図にします。",
       "ko": "지정 관람선에서 숲과 제향길이 봉분으로 이어지도록 구도를 잡아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "ihwajang",
@@ -1403,7 +1458,8 @@
       "zh": "在公共巷道外拍宅院外观与山坡环境。",
       "ja": "公道から邸宅の外観と斜面の環境を写します。",
       "ko": "공용 골목에서 옛집 외관과 언덕의 풍경을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "seoul-museum-of-history",
@@ -1427,7 +1483,7 @@
       "ja": "ソウル歴史博物館",
       "ko": "서울역사박물관"
     },
-    "source": "https://museum.seoul.go.kr/",
+    "source": "https://museum.seoul.go.kr/eng/visit/visInfo.jsp",
     "photo": "https://www.viator.com/ja-JP/blog/Must-See-Museums-in-Seoul/l28622",
     "image": "/nearby/seoul-museum-of-history.jpg",
     "background": {
@@ -1436,8 +1492,13 @@
       "ja": "城壁に囲まれた都から大都市へと発展した歴史を紹介します。城門、市場、宮殿街を巡る前に立ち寄ると、街の成り立ちがわかります。",
       "ko": "성곽 도시에서 대도시로 성장한 서울의 역사를 다룹니다. 성문과 시장, 궁궐 거리로 가기 전에 보면 도시의 형성을 이해하기 좋습니다."
     },
-    "free": false,
-    "hours": null,
+    "free": true,
+    "hours": {
+      "en": "09:00–18:00, last entry 17:30. Friday evening opening until 22:00. Closed Mondays and January 1.",
+      "zh": "09:00–18:00，17:30 停止入场。周五延长至 22:00，周一和 1 月 1 日闭馆。",
+      "ja": "09:00〜18:00、最終入館17:30。金曜は22:00まで延長。月曜と1月1日は休館。",
+      "ko": "09:00~18:00, 입장 마감 17:30. 금요일은 22:00까지 연장합니다. 월요일과 1월 1일은 휴관합니다."
+    },
     "approach": {
       "en": "From Gwanghwamun take Saemunan-ro west to the museum forecourt.",
       "zh": "从光化门沿新门内路向西步行至博物馆前广场。",
@@ -1449,7 +1510,8 @@
       "zh": "先在前广场拍完整馆体，再进馆对照城市模型和旧地图。",
       "ja": "前庭から建物を写してから、館内で都市模型と古地図を見比べます。",
       "ko": "앞 광장에서 건물을 담고 안에서 도시 모형과 옛 지도를 비교해 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "sewoon-sangga",
@@ -1490,7 +1552,8 @@
       "zh": "站在公共人行道拍层叠店面和建筑中央的纵向线条。",
       "ja": "公道から重なる店舗と建物中央の縦のラインを撮ります。",
       "ko": "공용 보도에서 층층이 쌓인 점포와 건물 중앙의 세로선을 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "ikseon-dong",
@@ -1531,7 +1594,8 @@
       "zh": "选行人可顺畅经过的巷口，沿连续屋檐取景。",
       "ja": "人が通れる路地の分岐で、軒の連なりを写します。",
       "ko": "사람들이 지나갈 수 있는 골목 갈림길에서 이어지는 처마를 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "myeongdong-cathedral",
@@ -1577,7 +1641,8 @@
       "zh": "到前庭后退几步，把砖砌钟楼及下方门廊拍全。",
       "ja": "前庭で少し下がり、レンガの塔と下の入口を一緒に収めます。",
       "ko": "앞마당에서 몇 걸음 물러서 벽돌 탑과 아래 입구를 함께 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "namdaemun",
@@ -1623,7 +1688,8 @@
       "zh": "从开阔人行道竖拍，让石拱和木构门楼同时入镜。",
       "ja": "広い歩道から縦構図で石のアーチと木造楼閣を収めます。",
       "ko": "열린 보도에서 돌 홍예와 목조 문루를 같은 세로 프레임에 담아 보세요."
-    }
+    },
+    "adultFeeKrw": null
   },
   {
     "slug": "deoksugung",
@@ -1647,7 +1713,7 @@
       "ja": "韓国国家遺産庁 宮陵遺跡本部",
       "ko": "국가유산청 궁능유적본부"
     },
-    "source": "https://royal.khs.go.kr/ENG/",
+    "source": "https://english.visitkorea.or.kr/svc/contents/contentsView.do?vcontsId=110650",
     "photo": "https://commons.wikimedia.org/wiki/File:%EB%8D%95%EC%88%98%EA%B6%81_%EC%A0%84%EA%B2%BD_%282013%29.jpg",
     "image": "/nearby/deoksugung.jpg",
     "background": {
@@ -1657,7 +1723,12 @@
       "ko": "한식과 서양식 건축이 함께 있어 대한제국기 역사를 보여 줍니다. 관람을 마친 뒤에는 바깥 돌담길로 이어 걸을 수 있습니다."
     },
     "free": false,
-    "hours": null,
+    "hours": {
+      "en": "09:00–21:00. Last entry 20:00. Normally closed Mondays.",
+      "zh": "09:00–21:00，20:00 停止入场。通常周一休宫。",
+      "ja": "09:00〜21:00、最終入場20:00。原則月曜休宮。",
+      "ko": "09:00~21:00, 입장 마감 20:00. 통상 월요일 휴궁입니다."
+    },
     "approach": {
       "en": "From City Hall Station use the palace-side approach to Daehanmun, then walk across the courtyard toward Seokjojeon.",
       "zh": "从市厅站走宫殿一侧的路到大汉门，入宫穿过庭院前往石造殿。",
@@ -1669,6 +1740,158 @@
       "zh": "在庭院边缘拍石造殿立面，再到邻近木构殿堂对照取景。",
       "ja": "中庭の端で石造殿の正面を写し、近くの木造の殿舎と見比べます。",
       "ko": "마당 끝에서 석조전의 석조 정면을 담고 가까운 목조 전각과 비교해 보세요."
-    }
+    },
+    "adultFeeKrw": 1000
+  },
+  {
+    "slug": "arko-art-center",
+    "name": {
+      "en": "ARKO Art Center",
+      "zh": "ARKO美术馆",
+      "ja": "アルコ美術館",
+      "ko": "아르코미술관"
+    },
+    "tip": {
+      "en": "Visit the contemporary exhibitions before continuing to the Daehangno theaters.",
+      "zh": "先看当代艺术展，再去大学路剧场。",
+      "ja": "現代美術展を見てから大学路の劇場へ向かいましょう。",
+      "ko": "현대미술 전시를 보고 대학로 극장으로 이어서 가세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 동숭길 3",
+    "manager": {
+      "en": "Arts Council Korea",
+      "zh": "韩国艺术委员会",
+      "ja": "韓国文化芸術委員会",
+      "ko": "한국문화예술위원회"
+    },
+    "source": "https://www.arko.or.kr/artcenter/",
+    "photo": "https://www.arko.or.kr/eng/about",
+    "image": "/nearby/arko-art-center.jpg",
+    "background": {
+      "en": "The Arts Council Korea gallery faces Marronnier Park. The brick exterior frames a public exhibition venue for contemporary art in the theater district.",
+      "zh": "韩国艺术委员会的展馆面向马罗尼埃公园。红砖建筑里设有面向公众的当代艺术展厅，走出美术馆就是剧场街区。",
+      "ja": "韓国文化芸術委員会の美術館はマロニエ公園に面します。劇場街の中に赤レンガの外観を持つ現代美術の展示施設があります。",
+      "ko": "한국문화예술위원회 미술관은 마로니에공원에 면해 있습니다. 극장가의 붉은 벽돌 건물에서 현대미술 전시를 만날 수 있습니다."
+    },
+    "free": true,
+    "hours": {
+      "en": "Tue–Sun 11:00–19:00. Check the exhibition page for extended hours.",
+      "zh": "周二至周日 11:00–19:00。延长开放时段见当期展览页面。",
+      "ja": "火〜日曜 11:00〜19:00。延長開館は展覧会ページへ。",
+      "ko": "화~일 11:00~19:00. 연장 운영은 전시 안내를 확인하세요."
+    },
+    "approach": {
+      "en": "From Hyehwa Exit 2, walk through Marronnier Park toward Dongsung-gil and follow the art center entrance signs.",
+      "zh": "从惠化站2号口穿过马罗尼埃公园，朝东崇街走，循美术馆入口指示入馆。",
+      "ja": "恵化駅2番出口からマロニエ公園を抜け、東崇ギル側の美術館入口の案内に従います。",
+      "ko": "혜화역 2번 출구에서 마로니에공원을 지나 동숭길 쪽 미술관 입구 표지를 따라가세요."
+    },
+    "photoSpot": {
+      "en": "From the park path, frame the red brick frontage with the trees in the foreground.",
+      "zh": "站在公园步道，让树木作前景，拍美术馆的红砖立面。",
+      "ja": "園路から木々を手前に入れ、赤レンガの正面を撮ります。",
+      "ko": "공원길에서 나무를 앞에 두고 붉은 벽돌 정면을 담아 보세요."
+    },
+    "adultFeeKrw": null
+  },
+  {
+    "slug": "arko-arts-theater",
+    "name": {
+      "en": "ARKO Arts Theater",
+      "zh": "ARKO艺术剧场",
+      "ja": "アルコ芸術劇場",
+      "ko": "아르코예술극장"
+    },
+    "tip": {
+      "en": "Read the venue line on your ticket before walking to the theater by Marronnier Park.",
+      "zh": "去马罗尼埃公园旁的剧场前，先看清票面写的是哪座剧场。",
+      "ja": "マロニエ公園脇の劇場へ向かう前に、チケットの会場名を確認しましょう。",
+      "ko": "마로니에공원 옆 극장으로 가기 전에 티켓에 적힌 공연장 이름을 확인하세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 대학로8길 7",
+    "manager": {
+      "en": "Arts Council Korea",
+      "zh": "韩国艺术委员会",
+      "ja": "韓国文化芸術委員会",
+      "ko": "한국문화예술위원회"
+    },
+    "source": "https://theater.arko.or.kr/home/en/display/region/content/JSVFN3luaDVVVnlXT2pxZzQ3MDZTTjIrQTNodGdWdU9ObVBzeXFyUzg2TTYxOD0%3D",
+    "photo": "https://theater.arko.or.kr/home/en/display/region/content/JSVFN3luaDVVVnlXT2pxZzQ3MDZTTjIrQTNodGdWdU9ObVBzeXFyUzg2TTYxOD0%3D",
+    "image": "/nearby/arko-arts-theater.jpg",
+    "background": {
+      "en": "ARKO Arts Theater has a main hall and a smaller hall. It shares ticket information with Daehakro Arts Theater, which has a separate entrance farther along the street.",
+      "zh": "ARKO艺术剧场设有大剧场和小剧场。它与大学路艺术剧场共用演出资讯入口，两个场馆的现场入口在同条街上的不同位置。",
+      "ja": "アルコ芸術劇場には大劇場と小劇場があります。大学路芸術劇場と公演案内を共有しますが、入口は同じ通りの別の場所にあります。",
+      "ko": "아르코예술극장에는 대극장과 소극장이 있습니다. 대학로예술극장과 공연 정보를 함께 안내하지만 같은 길에서 출입구 위치는 서로 다릅니다."
+    },
+    "free": false,
+    "hours": null,
+    "approach": {
+      "en": "Use Hyehwa Exit 2 and enter Daehak-ro 8-gil from the Marronnier Park side. Match the hall name to posted signs.",
+      "zh": "从惠化站2号口走到马罗尼埃公园，从公园一侧进入大学路8街，按票面厅名找入口。",
+      "ja": "恵化駅2番出口から公園側の大学路8ギルへ入り、チケットのホール名と案内を照合します。",
+      "ko": "혜화역 2번 출구에서 마로니에공원 옆 대학로8길로 들어가 티켓의 공연장 이름과 현장 표지를 대조하세요."
+    },
+    "photoSpot": {
+      "en": "Frame the entrance and playbills from the sidewalk before doors open.",
+      "zh": "开门前站在人行道拍入口和海报，避开排队区域。",
+      "ja": "開場前に歩道から入口と公演ポスターを撮りましょう。",
+      "ko": "입장 전에 인도에서 입구와 공연 포스터를 담아 보세요."
+    },
+    "adultFeeKrw": null
+  },
+  {
+    "slug": "museum-of-medicine",
+    "name": {
+      "en": "Seoul National University Hospital Museum of Medicine",
+      "zh": "首尔大学医院医学博物馆",
+      "ja": "ソウル大学病院医学博物館",
+      "ko": "서울대학교병원의학박물관"
+    },
+    "tip": {
+      "en": "Look at medical instruments and historic records inside the former hospital building.",
+      "zh": "走进旧医院楼，看不同时期的医疗器具与档案。",
+      "ja": "旧病院の建物で歴代の医療器具と記録を見学します。",
+      "ko": "옛 병원 건물 안에서 시대별 의료 기구와 기록을 살펴보세요."
+    },
+    "station": "혜화역",
+    "address": "종로구 대학로 101",
+    "manager": {
+      "en": "Seoul National University Hospital",
+      "zh": "首尔大学医院",
+      "ja": "ソウル大学病院",
+      "ko": "서울대학교병원"
+    },
+    "source": "https://english.visitkorea.or.kr/svc/whereToGo/locIntrdn/rgnContentsView.do?vcontsId=193521",
+    "photo": "https://ontrip.kr/travel-guides/details/130275",
+    "image": "/nearby/museum-of-medicine.jpg",
+    "background": {
+      "en": "The museum occupies the former Daehan Hospital. Its collections trace the growth of modern Korean medicine and the changes in the hospital itself.",
+      "zh": "博物馆设在原大韩医院建筑内。展品沿着韩国近代医学的发展展开，也讲述这家医院自身的变迁。",
+      "ja": "旧大韓医院の建物を使い、韓国の近代医学と病院の変遷をたどる資料を展示します。",
+      "ko": "옛 대한의원 건물에 자리하며 한국 근대 의학의 발전과 병원의 변천을 보여 줍니다."
+    },
+    "free": true,
+    "hours": {
+      "en": "Mon–Fri 09:00–18:00, Sat 10:00–15:00. Closed on Sundays, holidays, May 1 and October 15.",
+      "zh": "周一至周五 09:00–18:00，周六 10:00–15:00。周日、节假日、5 月 1 日和 10 月 15 日闭馆。",
+      "ja": "月〜金 09:00〜18:00、土 10:00〜15:00。日曜、祝日、5月1日、10月15日は休館。",
+      "ko": "월~금 09:00~18:00, 토 10:00~15:00. 일요일과 공휴일, 5월 1일, 10월 15일은 휴관합니다."
+    },
+    "approach": {
+      "en": "From Hyehwa follow Daehak-ro to the hospital grounds and follow campus signs for the medical museum.",
+      "zh": "从惠化站沿大学路走到医院院区，按院内医学博物馆指示前往旧楼。",
+      "ja": "恵化駅から大学路沿いに病院へ行き、構内の医学博物館の案内に従います。",
+      "ko": "혜화역에서 대학로를 따라 병원 단지로 가서 의학박물관 표지를 따라가세요."
+    },
+    "photoSpot": {
+      "en": "Photograph the old brick façade and its central tower from outside, keeping the hospital approach clear.",
+      "zh": "在旧楼外拍砖砌立面和中央塔楼，留出医院通行空间。",
+      "ja": "建物の外からレンガの正面と中央の塔を写し、病院の通路は空けましょう。",
+      "ko": "건물 밖에서 벽돌 정면과 중앙 탑을 찍되 병원 통행로를 비워 주세요."
+    },
+    "adultFeeKrw": null
   }
 ]
