@@ -19,7 +19,7 @@ import MapEmbed from '../../components/MapEmbed.astro';
 import DeepDive from '../../components/DeepDive.astro';
 import Downloads from '../../components/Downloads.astro';
 import FAQ from '../../components/FAQ.astro';
-import { labels, type NearbyLanguage } from '../../data/nearby';
+import { labels, nearby, type NearbyLanguage } from '../../data/nearby';
 import { getI18n, languagesList } from '../../i18n/ui';
 
 export function getStaticPaths() {
@@ -27,6 +27,10 @@ export function getStaticPaths() {
 }
 
 const { messages, lang } = getI18n(Astro.url);
+const nearbyLang = lang as NearbyLanguage;
+const nearbyLabel = labels[nearbyLang].nearby;
+const nearbyPicks = nearby.filter(({ slug }) => ['daehangno', 'ihwa-mural-village', 'naksan-park'].includes(slug));
+
 const faq = messages.faq;
 const faqLd = (() => {
   const categories = faq?.categories ?? [];
@@ -52,9 +56,17 @@ const faqLd = (() => {
   <Hero />
   <QuickFactsDashboard />
   <Intro />
-  <div class="max-w-6xl mx-auto px-4 py-5">
-    <a class="font-semibold underline underline-offset-4" href={`/${lang}/nearby/`}>{labels[lang as NearbyLanguage].nearby}</a>
-  </div>
+  <section class="max-w-6xl mx-auto px-4 py-7 space-y-4" aria-labelledby="home-nearby">
+    <h2 id="home-nearby" class="text-2xl font-semibold">{nearbyLabel}</h2>
+    <ul class="grid gap-3 sm:grid-cols-3">
+      {nearbyPicks.map((place) => (
+        <li class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)]">
+          <a class="block px-4 py-3 font-semibold hover:underline" href={`/${lang}/nearby/${place.slug}/`}>{place.name[nearbyLang]}</a>
+        </li>
+      ))}
+    </ul>
+    <a class="inline-block font-semibold underline underline-offset-4" href={`/${lang}/nearby/`}>{nearbyLabel} · {nearby.length}</a>
+  </section>
   <HumanitiesDossier />
   <DeepDive />
   <Transport />

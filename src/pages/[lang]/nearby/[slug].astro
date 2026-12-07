@@ -14,8 +14,17 @@ const { place } = Astro.props;
 const lang = Astro.params.lang as NearbyLanguage;
 const copy = labels[lang];
 const visit = visitCopy[lang];
-const { name, tip, station, address, image, photo, source, manager, free, background, hours } = place;
+const { name, tip, station, address, image, photo, source, manager, free, background, hours, approach, photoSpot } = place;
 const title = name[lang];
+const districtName = address.startsWith('성북구')
+  ? { en: 'Seongbuk-gu', zh: '城北区', ja: '城北区', ko: '성북구' }[lang]
+  : { en: 'Jongno-gu', zh: '钟路区', ja: '鍾路区', ko: '종로구' }[lang];
+const guide = {
+  en: { about: `About ${title}`, district: 'Administrative district', photo: 'Where to take photos', transport: 'Getting there', directions: 'Walking directions from the station', suggestion: 'Visit tips' },
+  zh: { about: `关于${title}`, district: '所在行政区', photo: '拍照机位', transport: '交通指南', directions: '从地铁站步行导航', suggestion: '游览建议' },
+  ja: { about: `${title}について`, district: '所在地の行政区', photo: '撮影ポイント', transport: 'アクセス', directions: '駅からの徒歩ルート', suggestion: '見学のヒント' },
+  ko: { about: `${title} 소개`, district: '소재 행정구역', photo: '사진 찍기 좋은 곳', transport: '교통 안내', directions: '지하철역에서 도보 길찾기', suggestion: '관람 팁' },
+}[lang];
 const admission = {
   en: ['Admission', 'Free entry'],
   zh: ['门票', '免费参观'],
@@ -25,7 +34,9 @@ const admission = {
 const hoursLabel = { en: 'Opening hours', zh: '开放时间', ja: '開館・開園時間', ko: '운영 시간' }[lang];
 const path = `nearby/${place.slug}`;
 const hub = `/${lang}/nearby/`;
-const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`서울 ${address} ${name.ko}`)}`;
+const destination = `서울 ${name.ko} ${address}`;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
+const walking = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(station + ' 서울')}&destination=${encodeURIComponent(destination)}&travelmode=walking`;
 const links = nearby.filter((other) => other.slug !== place.slug && other.station === station).slice(0, 3);
 const canonical = buildAlternates(path)[lang];
 const ld = {
@@ -41,10 +52,10 @@ const ld = {
   address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: 'Seoul', addressCountry: 'KR' },
 };
 const questions = [
-  [copy.byTrain, stationLabel(station, lang)],
-  [copy.onMap, '서울 ' + address + ' ' + name.ko],
-  [copy.tickets, copy.plan],
-  [visit.photoTip, tip[lang]],
+  [copy.byTrain, approach[lang]],
+  [copy.onMap, destination],
+  [copy.tickets, free ? admission[1] : copy.plan],
+  [visit.photoTip, photoSpot[lang]],
   [visit.combine, links.map((other) => other.name[lang]).join(lang === 'en' ? ', ' : ' · ') || copy.nearby],
 ];
 ---
@@ -62,27 +73,38 @@ const questions = [
         <figcaption class="text-sm"><a class="underline" href={photo}>{copy.photo}</a></figcaption>
       </figure>
     </header>
+    <section class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-3" aria-labelledby="about-place">
+      <h2 id="about-place" class="text-2xl font-semibold">{guide.about}</h2>
+      <p><strong>{manager ? copy.operator : guide.district}</strong> · {manager?.[lang] ?? districtName}</p>
+      <p>{background[lang]}</p>
+      <a class="inline-block underline" href={source}>{copy.official}</a>
+    </section>
     <section class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-4">
       <h2 class="text-2xl font-semibold">{copy.facts}</h2>
       <dl class="space-y-3">
-        {manager && <div><dt class="font-semibold">{copy.operator}</dt><dd>{manager[lang]}</dd></div>}
         <div><dt class="font-semibold">{copy.name}</dt><dd lang="ko">{name.ko}</dd></div>
         <div><dt class="font-semibold">{visit.address}</dt><dd lang="ko">{address}</dd></div>
-        <div><dt class="font-semibold">{copy.station}</dt><dd><a class="underline" href={`https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(station + ' 서울')}&destination=${encodeURIComponent('서울 ' + address + ' ' + name.ko)}&travelmode=walking`}>{stationLabel(station, lang)}</a></dd></div>
+        <div><dt class="font-semibold">{copy.station}</dt><dd><a class="underline" href={walking}>{stationLabel(station, lang)}</a></dd></div>
         {hours && <div><dt class="font-semibold">{hoursLabel}</dt><dd>{hours[lang]}</dd></div>}
         {free && <div><dt class="font-semibold">{admission[0]}</dt><dd>{admission[1]}</dd></div>}
         <div><dt class="font-semibold">{copy.before}</dt><dd>{copy.plan} <a class="underline" href={source}>{copy.official}</a></dd></div>
       </dl>
     </section>
     <section class="space-y-3">
-      <h2 class="text-2xl font-semibold">{visit.highlight}</h2>
-      <p>{background[lang]}</p>
+      <h2 class="text-2xl font-semibold">{guide.suggestion}</h2>
+      <p>{tip[lang]}</p>
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{visit.route}</h2>
       <ol class="list-decimal pl-6 space-y-2">
-        <li>{visit.start}</li><li>{tip[lang]}</li><li>{visit.stop}</li>
+        <li>{approach[lang]}</li>
+        <li>{tip[lang]}</li>
+        <li>{photoSpot[lang]}</li>
       </ol>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{guide.photo}</h2>
+      <p>{photoSpot[lang]}</p>
     </section>
     {['daehangno', 'ihwa-mural-village', 'naksan-park'].includes(place.slug) && (
       <DaehangnoWalk lang={lang} current={place.slug} />
@@ -97,8 +119,19 @@ const questions = [
         <details class="rounded-lg border border-[var(--border-color)] p-4">
           <summary class="font-semibold cursor-pointer">{question}</summary>
           <p class="mt-2" lang={index === 1 ? 'ko' : undefined}>{answer}</p>
+          {index === 0 && <a class="underline" href={walking}>{guide.directions}</a>}
+          {index === 2 && <a class="underline" href={source}>{copy.official}</a>}
         </details>
       ))}
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{guide.transport}</h2>
+      <p><span lang="ko">{address}</span> · {stationLabel(station, lang)}</p>
+      <p>{approach[lang]}</p>
+      <ul class="flex flex-wrap gap-4">
+        <li><a class="underline" href={map}>{copy.maps}</a></li>
+        <li><a class="underline" href={walking}>{guide.directions}</a></li>
+      </ul>
     </section>
     <section class="space-y-3">
       <h2 class="text-2xl font-semibold">{copy.onward}</h2>
