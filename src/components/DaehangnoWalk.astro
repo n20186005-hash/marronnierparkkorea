@@ -1,0 +1,118 @@
+---
+import { nearby, type NearbyLanguage } from '../data/nearby';
+
+interface Props {
+  lang: NearbyLanguage;
+  current?: string;
+}
+
+const { lang, current } = Astro.props;
+const copy = {
+  zh: {
+    title: '惠化站到骆山城墙步行路线',
+    intro: '从地铁 4 号线惠化站 2 号口出发，先走大学路的剧场街区，再从梨花洞爬上骆山。想看演出，可先确定开演时间，再决定是否走完全程。',
+    start: '惠化站 2 号口 · 马罗尼埃公园',
+    directions: [
+      '出站后沿大学路走到马罗尼埃公园。需要电梯时，跟随站内 2 号口方向的电梯指示。',
+      '从公园一侧进入大学路 8 街，先看 ARKO 艺术剧场一带的节目和入口。离开剧场区后，朝梨花庄街方向走，循梨花壁画村的路牌上坡。',
+      '沿公开巷道往山坡上方走，顺着骆山公园和汉阳都城的指示接上城墙步道。街巷较窄，拍照时给住户留出门口和台阶。',
+      '上到城墙边后，沿城墙往骆山公园文化广场走。想少走回头路，可沿城墙往兴仁之门方向下坡，从东大门站离开。',
+    ],
+    photos: [
+      '公园步道上可以拍树冠和周边建筑同框，拍完从剧场一侧继续走。',
+      '在公共人行道找有演出海报和剧场招牌的角度，避开检票队伍。',
+      '在有余地的公共坡道上回望屋顶，把坡巷和远处城区带进画面。',
+      '在城墙步道的开阔处顺着石墙取景，再回身拍山下屋顶。用步道上的视角即可。',
+    ],
+    photo: '拍照机位', source: '首尔汉阳都城步行指南', access: 'ARKO 到达指引', hub: '查看完整步行路线',
+  },
+  en: {
+    title: 'Hyehwa Station to Naksan City Wall on foot',
+    intro: 'Start at Exit 2 of Hyehwa Station on Line 4. Explore Daehangno’s theaters before climbing through Ihwa-dong to Naksan. If you have a show ticket, work backward from curtain time.',
+    start: 'Hyehwa Station Exit 2 and Marronnier Park',
+    directions: [
+      'At Exit 2, follow Daehak-ro to Marronnier Park. For step-free station access, follow the elevator signs in the direction of Exit 2.',
+      'Enter Daehak-ro 8-gil beside the park to see what is on around ARKO Arts Theater. Then head toward Ihwajang-gil and follow signs uphill to Ihwa Mural Village.',
+      'Stay on the public lanes as they climb. Follow signs for Naksan Park and the Seoul City Wall to join the wall path. Keep residential doors and steps clear when taking photos.',
+      'Follow the wall toward Naksan Park Cultural Plaza. For a through walk, turn back along the wall, descend toward Heunginjimun and finish at Dongdaemun Station.',
+    ],
+    photos: [
+      'From a park path, frame the tree canopy with the buildings around the square.',
+      'From the public sidewalk, look for a composition with playbills and theater signs. Leave the theater queue clear.',
+      'From a wider stretch of public lane, look back downhill to frame the roofs and the city beyond.',
+      'From a clear stretch of the wall path, use the line of stonework to lead into the frame, then turn toward the rooftops below.',
+    ],
+    photo: 'Photo spot', source: 'Seoul City Wall walking guide', access: 'ARKO access directions', hub: 'See the full walking route',
+  },
+  ja: {
+    title: '恵化駅から駱山の城壁まで歩く',
+    intro: '地下鉄4号線の恵化駅2番出口を出て、大学路の劇場街を経由し、梨花洞から駱山へ登ります。公演を見る日は開演時刻から逆算して歩きましょう。',
+    start: '恵化駅2番出口・マロニエ公園',
+    directions: [
+      '2番出口から大学路を進んでマロニエ公園へ。エレベーターを利用する場合は、駅構内の2番出口方面の案内に従います。',
+      '公園脇から大学路8ギルに入り、アルコ芸術劇場周辺の公演案内や入口を確認します。その後は梨花荘ギル方面へ進み、梨花壁画村の案内に沿って坂を上ります。',
+      '坂の公道を進み、駱山公園と漢陽都城の案内をたどって城壁沿いの道へ。撮影時も住宅の出入口や階段を空けておきましょう。',
+      '城壁に沿って駱山公園の文化広場へ。東大門駅へ抜けるなら、城壁沿いを引き返して興仁之門方面へ下ります。',
+    ],
+    photos: [
+      '園路から木の枝葉と広場を囲む建物を一緒に写してみましょう。',
+      '歩道から公演ポスターと劇場の看板を画面に入れ、入場列の通路を空けましょう。',
+      '少し広い公道から坂の下を振り返り、屋根の連なりとその先の街を写せます。',
+      '城壁沿いの開けた道から石積みのラインを画面に入れ、振り返って眼下の屋根も眺めましょう。',
+    ],
+    photo: '撮影ポイント', source: 'ソウル漢陽都城の散策ガイド', access: 'アルコのアクセス案内', hub: '散策ルート全体を見る',
+  },
+  ko: {
+    title: '혜화역에서 낙산 성곽까지 걷는 길',
+    intro: '지하철 4호선 혜화역 2번 출구에서 출발해 대학로 극장가를 둘러보고 이화동을 지나 낙산으로 오릅니다. 공연을 볼 날에는 시작 시간에 맞춰 코스를 조절하세요.',
+    start: '혜화역 2번 출구 · 마로니에공원',
+    directions: [
+      '2번 출구에서 대학로를 따라 마로니에공원으로 갑니다. 엘리베이터를 이용하려면 역 안에서 2번 출구 방향 표지를 따라가세요.',
+      '공원 옆 대학로8길로 들어가 아르코예술극장 주변의 공연 안내와 입구를 살펴봅니다. 극장가를 나온 뒤 이화장길 방향으로 가서 이화벽화마을 표지를 따라 오르막을 올라갑니다.',
+      '공용 골목을 따라 올라가 낙산공원과 한양도성 표지를 보고 성곽길에 합류합니다. 사진을 찍을 때도 주택 출입구와 계단은 비워 주세요.',
+      '성곽을 따라 낙산공원 문화광장 쪽으로 걷습니다. 동대문역으로 이어서 가려면 성곽을 따라 돌아와 흥인지문 방면으로 내려갑니다.',
+    ],
+    photos: [
+      '공원 산책로에서 나무 잎과 광장 주변 건물을 한 화면에 담아 보세요.',
+      '인도에서 공연 포스터와 극장 간판을 담아 보세요. 입장 대기 줄이 지나는 공간은 비워 주세요.',
+      '폭이 넓은 공용 골목에서 내리막 쪽을 돌아보면 지붕과 그 너머 도심을 함께 담을 수 있습니다.',
+      '성곽길이 트이는 곳에서 돌담의 선을 따라 구도를 잡고, 돌아서서 아래쪽 지붕도 담아 보세요.',
+    ],
+    photo: '사진 찍기 좋은 곳', source: '서울 한양도성 도보 안내', access: '아르코 오시는 길', hub: '전체 도보 코스 보기',
+  },
+}[lang];
+
+const root = `/${lang}/`;
+const hub = `${root}nearby/`;
+const stops = ['daehangno', 'ihwa-mural-village', 'naksan-park'].map((slug) => {
+  const place = nearby.find((item) => item.slug === slug);
+  if (!place) throw new Error(`Missing walk stop: ${slug}`);
+  return { slug, href: `${hub}${slug}/`, title: place.name[lang], image: place.image };
+});
+const steps = [{ slug: 'start', href: root, title: copy.start, image: undefined }, ...stops];
+---
+<section id="hyehwa-naksan-walk" class="scroll-mt-24 rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-4">
+  <h2 class="text-2xl font-semibold">{copy.title}</h2>
+  <p>{copy.intro}</p>
+  <ol class="list-decimal pl-6 space-y-4">
+    {steps.map((step, index) => (
+      <li>
+        <h3 class="font-semibold">
+          {step.slug === current ? <span aria-current="page">{step.title}</span> : <a class="underline underline-offset-4" href={step.href}>{step.title}</a>}
+        </h3>
+        <p class="mt-1">{copy.directions[index]}</p>
+        <p class="mt-1 text-sm"><strong>{copy.photo}</strong> · {copy.photos[index]}</p>
+        {!current && step.image && (
+          <a class="mt-2 block max-w-xs" href={step.href}>
+            <img src={step.image} alt={step.title} width="480" height="270" loading="lazy" class="aspect-video w-full rounded-lg object-cover" />
+          </a>
+        )}
+      </li>
+    ))}
+  </ol>
+  <p class="flex flex-wrap gap-3 text-sm">
+    {current && <a class="underline" href={`${hub}#hyehwa-naksan-walk`}>{copy.hub}</a>}
+    <a class="underline" href="https://seoulcitywall.seoul.go.kr/_data/guidebook_en.pdf#page=15">{copy.source}</a>
+    <a class="underline" href="https://www.arko.or.kr/artcenter/assets/download/2022_art_center_manual.pdf#page=2">{copy.access}</a>
+  </p>
+</section>

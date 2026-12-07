@@ -17,6 +17,8 @@
     "backToHome": "返回首页"
   },
   "common": {
+    "toggleMenu": "展开或收起导航菜单",
+    "siteInformation": "网站说明",
     "changeLanguage": "切换语言",
     "toggleTheme": "切换主题"
   },

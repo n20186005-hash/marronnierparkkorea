@@ -1,0 +1,197 @@
+---
+import DaehangnoWalk from '../../../components/DaehangnoWalk.astro';
+import { visitPractical } from '../../../data/visit-practical';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { buildAlternates, languagesList } from '../../../i18n/ui';
+import { labels, nearby, stationLabel, visitCopy, type NearbyLanguage } from '../../../data/nearby';
+
+export function getStaticPaths() {
+  return languagesList.flatMap((lang) => nearby.map((place) => ({
+    params: { lang, slug: place.slug }, props: { place },
+  })));
+}
+
+const { place } = Astro.props;
+const lang = Astro.params.lang as NearbyLanguage;
+const copy = labels[lang];
+const visit = visitCopy[lang];
+const { name, tip, station, address, image, photo, source, manager, free, background, hours, approach, photoSpot, adultFeeKrw } = place;
+const title = name[lang];
+const practical = visitPractical(place.slug, lang);
+const districtName = address.startsWith('성북구')
+  ? { en: 'Seongbuk-gu', zh: '城北区', ja: '城北区', ko: '성북구' }[lang]
+  : { en: 'Jongno-gu', zh: '钟路区', ja: '鍾路区', ko: '종로구' }[lang];
+const guide = {
+  en: { about: `About ${title}`, district: 'Administrative district', photo: 'Where to take photos', transport: 'Getting there', directions: 'Walking directions from the station', suggestion: 'Visit tips' },
+  zh: { about: `关于${title}`, district: '所在行政区', photo: '拍照机位', transport: '交通指南', directions: '从地铁站步行导航', suggestion: '游览建议' },
+  ja: { about: `${title}について`, district: '所在地の行政区', photo: '撮影ポイント', transport: 'アクセス', directions: '駅からの徒歩ルート', suggestion: '見学のヒント' },
+  ko: { about: `${title} 소개`, district: '소재 행정구역', photo: '사진 찍기 좋은 곳', transport: '교통 안내', directions: '지하철역에서 도보 길찾기', suggestion: '관람 팁' },
+}[lang];
+const admission = {
+  en: ['Admission', 'Free entry'],
+  zh: ['门票', '免费参观'],
+  ja: ['入場料', '無料'],
+  ko: ['입장료', '무료'],
+}[lang];
+const hoursLabel = { en: 'Opening hours', zh: '开放时间', ja: '開館・開園時間', ko: '운영 시간' }[lang];
+const scheduleText = hours?.[lang] ?? (practical.openStreet ? practical.streetHours : practical.schedule);
+const secretGarden = {
+  en: 'A separate adult Secret Garden ticket costs KRW 5,000.',
+  zh: '后苑另购成人票 5,000 韩元。',
+  ja: '後苑の大人用チケットは別途5,000ウォンです。',
+  ko: '후원은 성인 기준 5,000원의 별도 입장권이 필요합니다.',
+}[lang];
+const feeText = free ? admission[1] : adultFeeKrw
+  ? `${practical.adult} · ${new Intl.NumberFormat(lang, { style: 'currency', currency: 'KRW' }).format(adultFeeKrw)}${place.slug === 'changdeokgung' ? ' · ' + secretGarden : ''}`
+  : practical.openStreet ? practical.streetCost : practical.tickets;
+const path = `nearby/${place.slug}`;
+const hub = `/${lang}/nearby/`;
+const destination = `서울 ${name.ko} ${address}`;
+const map = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(destination)}`;
+const walking = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent(station + ' 서울')}&destination=${encodeURIComponent(destination)}&travelmode=walking`;
+const nearbyAtStation = nearby.filter((other) => other.slug !== place.slug && other.station === station);
+const links = station === '혜화역'
+  ? [...nearbyAtStation.filter((other) => ['arko-art-center', 'arko-arts-theater', 'museum-of-medicine'].includes(other.slug)),
+      ...nearbyAtStation.filter((other) => !['arko-art-center', 'arko-arts-theater', 'museum-of-medicine'].includes(other.slug))].slice(0, 5)
+  : nearbyAtStation.slice(0, 3);
+const canonical = buildAlternates(path)[lang];
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristAttraction',
+  name: title,
+  alternateName: name.ko,
+  description: tip[lang],
+  url: canonical,
+  image: new URL(image, canonical).href,
+  hasMap: map,
+  ...(free ? { isAccessibleForFree: true } : {}),
+  address: { '@type': 'PostalAddress', streetAddress: address, addressLocality: 'Seoul', addressCountry: 'KR' },
+};
+const questions = [
+  [copy.byTrain, approach[lang]],
+  [copy.onMap, destination],
+  [copy.tickets, feeText],
+  [visit.photoTip, photoSpot[lang]],
+  [visit.combine, links.map((other) => other.name[lang]).join(lang === 'en' ? ', ' : ' · ') || copy.nearby],
+  [practical.openQ, scheduleText],
+  [practical.timing, practical.advice],
+  [practical.stayQ, stationLabel(station, lang) + ' · ' + practical.lodging],
+];
+---
+<BaseLayout title={`${title} · ${copy.nearby} | ${copy.home}`} description={tip[lang]} path={path} socialImage={ld.image} parkMetadata={false}>
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(ld)}></script>
+  <article class="max-w-5xl mx-auto px-4 py-10 space-y-8">
+    <a class="underline" href={hub}>{copy.nearby}</a>
+    <header class="space-y-4">
+      <h1 class="text-4xl md:text-5xl font-semibold">{title}</h1>
+      <p class="text-lg">{tip[lang]}</p>
+      {hours && <p>{hours[lang]}</p>}
+      {place.slug === 'arko-arts-theater' && <p>{scheduleText}</p>}
+      <a class="inline-block underline" href={map}>{practical.rating}</a>
+      <a class="underline" href={map}>{copy.maps}</a>
+      <figure class="space-y-2">
+        <img src={image} alt={title} width="800" height="450" fetchpriority="high" class="w-full max-h-[32rem] object-contain rounded-xl bg-[var(--bg-tertiary)]" />
+        <figcaption class="text-sm"><a class="underline" href={photo}>{copy.photo}</a></figcaption>
+      </figure>
+    </header>
+    <section class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-3" aria-labelledby="about-place">
+      <h2 id="about-place" class="text-2xl font-semibold">{guide.about}</h2>
+      <p><strong>{manager ? copy.operator : guide.district}</strong> · {manager?.[lang] ?? districtName}</p>
+      <p>{background[lang]}</p>
+      <a class="inline-block underline" href={source}>{copy.official}</a>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{practical.intro}</h2>
+      <p>{approach[lang]}</p>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{guide.suggestion}</h2>
+      <p>{tip[lang]}</p>
+    </section>
+    <section class="rounded-xl border border-[var(--border-color)] bg-[var(--card-bg)] p-5 space-y-4">
+      <h2 class="text-2xl font-semibold">{copy.facts}</h2>
+      <dl class="space-y-3">
+        <div><dt class="font-semibold">{copy.name}</dt><dd lang="ko">{name.ko}</dd></div>
+        <div><dt class="font-semibold">{visit.address}</dt><dd lang="ko">{address}</dd></div>
+        <div><dt class="font-semibold">{copy.station}</dt><dd><a class="underline" href={walking}>{stationLabel(station, lang)}</a></dd></div>
+        <div><dt class="font-semibold">{hoursLabel}</dt><dd>{scheduleText}</dd></div>
+        <div><dt class="font-semibold">{admission[0]}</dt><dd>{feeText}</dd></div>
+        <div><dt class="font-semibold">{copy.before}</dt><dd>{copy.plan} <a class="underline" href={source}>{copy.official}</a></dd></div>
+      </dl>
+    </section>
+    <div class="grid gap-4 sm:grid-cols-2">
+      <section class="rounded-xl border border-[var(--border-color)] p-5 space-y-2">
+        <h2 class="text-xl font-semibold">{hoursLabel}</h2>
+        <p>{scheduleText}</p>
+        <a class="underline" href={source}>{copy.official}</a>
+      </section>
+      <section class="rounded-xl border border-[var(--border-color)] p-5 space-y-2">
+        <h2 class="text-xl font-semibold">{admission[0]}</h2>
+        <p>{feeText}</p>
+        <a class="underline" href={source}>{copy.official}</a>
+      </section>
+    </div>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{practical.features}</h2>
+      <ul class="list-disc pl-6 space-y-1">
+        <li><a href="#about-place" class="underline">{guide.about}</a></li>
+        <li><a href="#photo-spot" class="underline">{guide.photo}</a></li>
+      </ul>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{visit.route}</h2>
+      <ol class="list-decimal pl-6 space-y-2">
+        <li>{approach[lang]}</li>
+        <li>{tip[lang]}</li>
+        <li>{photoSpot[lang]}</li>
+      </ol>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{practical.rules}</h2>
+      <p>{practical.advice}</p>
+    </section>
+    <section class="space-y-3">
+      <h2 id="photo-spot" class="text-2xl font-semibold">{guide.photo}</h2>
+      <p>{photoSpot[lang]}</p>
+    </section>
+    {['daehangno', 'ihwa-mural-village', 'naksan-park'].includes(place.slug) && (
+      <DaehangnoWalk lang={lang} current={place.slug} />
+    )}
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{practical.stay}</h2>
+      <p><strong>{stationLabel(station, lang)}</strong> · {practical.lodging}</p>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.reviews}</h2>
+      <a class="underline" href={map}>{copy.read}</a>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.faq}</h2>
+      {questions.map(([question, answer], index) => (
+        <details class="rounded-lg border border-[var(--border-color)] p-4">
+          <summary class="font-semibold cursor-pointer">{question}</summary>
+          <p class="mt-2" lang={index === 1 ? 'ko' : undefined}>{answer}</p>
+          {index === 0 && <a class="underline" href={walking}>{guide.directions}</a>}
+          {index === 2 && <a class="underline" href={source}>{copy.official}</a>}
+        </details>
+      ))}
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{guide.transport}</h2>
+      <p><span lang="ko">{address}</span> · {stationLabel(station, lang)}</p>
+      <p>{approach[lang]}</p>
+      <ul class="flex flex-wrap gap-4">
+        <li><a class="underline" href={map}>{copy.maps}</a></li>
+        <li><a class="underline" href={walking}>{guide.directions}</a></li>
+      </ul>
+    </section>
+    <section class="space-y-3">
+      <h2 class="text-2xl font-semibold">{copy.onward}</h2>
+      <ul class="flex flex-wrap gap-4">
+        <li><a class="underline" href={`/${lang}/`}>{copy.home}</a></li>
+        {links.map((other) => <li><a class="underline" href={`${hub}${other.slug}/`}>{other.name[lang]}</a></li>)}
+        <li><a class="underline" href={hub}>{copy.nearby}</a></li>
+      </ul>
+    </section>
+  </article>
+</BaseLayout>

@@ -10,9 +10,11 @@ interface Props {
   title: string;
   description: string;
   path?: string;
+  socialImage?: string;
+  parkMetadata?: boolean;
 }
 
-const { title, description, path = '' } = Astro.props;
+const { title, description, path = '', socialImage, parkMetadata = true } = Astro.props;
 const lang = getLangFromUrl(Astro.url);
 const htmlLang = htmlLangAttr(lang);
 const alts = buildAlternates(path);
@@ -140,18 +142,18 @@ const jsonLd = {
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[lang] ?? lang} />
-    <meta property="og:image" content="https://marronnierparkkorea.com/gallery/marronnier-park-1.jpg" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
+    <meta property="og:image" content={socialImage ?? "https://marronnierparkkorea.com/gallery/marronnier-park-1.jpg"} />
+    {!socialImage && <meta property="og:image:width" content="1200" />}
+    {!socialImage && <meta property="og:image:height" content="630" />}
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:image" content="https://marronnierparkkorea.com/gallery/marronnier-park-1.jpg" />
+    <meta name="twitter:image" content={socialImage ?? "https://marronnierparkkorea.com/gallery/marronnier-park-1.jpg"} />
 
     <meta name="google-adsense-account" content="ca-pub-XXXXXXXXXX" />
     <script is:inline async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXX" crossorigin="anonymous"></script>
 
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>
-    <script type="application/ld+json" is:inline set:html={JSON.stringify(parkLd)}></script>
+    {parkMetadata && <script type="application/ld+json" is:inline set:html={JSON.stringify(jsonLd)}></script>}
+    {parkMetadata && <script type="application/ld+json" is:inline set:html={JSON.stringify(breadcrumbLd)}></script>}
+    {parkMetadata && <script type="application/ld+json" is:inline set:html={JSON.stringify(parkLd)}></script>}
 
     <script is:inline>
       (function () {
