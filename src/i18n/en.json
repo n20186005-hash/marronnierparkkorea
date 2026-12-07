@@ -17,6 +17,8 @@
     "backToHome": "Back to home"
   },
   "common": {
+    "toggleMenu": "Toggle navigation menu",
+    "siteInformation": "Site information",
     "changeLanguage": "Change language",
     "toggleTheme": "Toggle theme"
   },
@@ -125,7 +127,7 @@
       {
         "icon": "🌳",
         "label": "Chestnut trees / Trees",
-        "value": "마로니에 shade",
+        "value": "Horse-chestnut shade",
         "note": "Named for the rows of horse-chestnut trees (마로니에, European horse-chestnut) from the old SNU campus; dense shade and urban greenery intertwine as Daehak-ro's most recognizable natural landmark."
       },
       {

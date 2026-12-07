@@ -17,6 +17,8 @@
     "backToHome": "홈으로 돌아가기"
   },
   "common": {
+    "toggleMenu": "탐색 메뉴 열기 또는 닫기",
+    "siteInformation": "사이트 안내",
     "changeLanguage": "언어 변경",
     "toggleTheme": "테마 전환"
   },

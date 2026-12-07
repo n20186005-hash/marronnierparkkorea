@@ -4,7 +4,7 @@ const { messages } = getI18n(Astro.url);
 const b = messages.nonprofitBanner;
 ---
 
-<div class="nonprofit-banner" role="note" aria-label="disclaimer">
+<div class="nonprofit-banner" role="note" aria-label={messages.common.siteInformation}>
   <div class="max-w-6xl mx-auto px-4 py-2.5 flex items-start sm:items-center gap-2.5">
     <span class="shrink-0 text-base leading-none" aria-hidden="true">🧭</span>
     <div class="min-w-0">
